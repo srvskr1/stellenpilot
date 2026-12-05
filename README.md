@@ -13,7 +13,7 @@
 
 <sub>All names, companies and jobs in this demo are fictional.</sub>
 
-**New in 2.0.0:** Today is now your job hunt at a glance. Pick 4, 8 or 12 weeks and compare them with the weeks before. See your best new matches, why your CV misses the others and which skill would add the most matches. Applications are ranked by match, stage or waiting time. Four models run on your own data, on your computer: a forecast of when an offer could come (with a slider for how many applications a week), skills that are clearly rising or falling, a For you order learned from your swipes, and reply rates with their likely range so a source with 2 applications does not look like a winner. Problems you can fix show as one plain line at the bottom, and the company watchlist now reads Workable too. Older releases are on the [releases page](https://github.com/srvskr1/stellenpilot/releases).
+**New in 1.0.0:** Today is now your job hunt at a glance. Pick 4, 8 or 12 weeks and compare them with the weeks before. See your best new matches, why your CV misses the others and which skill would add the most matches. Applications are ranked by match, stage or waiting time. Four models run on your own data, on your computer: a forecast of when an offer could come (with a slider for how many applications a week), skills that are clearly rising or falling, a For you order learned from your swipes, and reply rates with their likely range so a source with 2 applications does not look like a winner. Problems you can fix show as one plain line at the bottom, and the company watchlist now reads Workable too. Older releases are on the [releases page](https://github.com/srvskr1/stellenpilot/releases).
 
 
 ## Install
