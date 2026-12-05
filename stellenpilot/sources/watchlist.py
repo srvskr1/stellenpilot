@@ -1,7 +1,7 @@
 """Company watchlist: read the public job feeds of companies you name.
 
 Many companies publish their openings through a hiring system with a free public feed:
-Greenhouse, Lever, Ashby, Personio and SmartRecruiters. These feeds are meant to be read by
+Greenhouse, Lever, Ashby, Personio, SmartRecruiters and Workable. These feeds are meant to be read by
 third parties (no login needed), so this is a clean, legal way to see new roles early,
 often before they reach the big job boards.
 
@@ -23,12 +23,12 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from importlib import resources
 
-from ..http import HttpError, request_json
+from ..http import HttpError, request_json, friendly_error
 from ..text import strip_html
 
 NAME = "watchlist"
 LABEL = "Company site"
-SYSTEMS = ("greenhouse", "lever", "ashby", "personio", "smartrecruiters")
+SYSTEMS = ("greenhouse", "lever", "ashby", "personio", "smartrecruiters", "workable")
 PROBLEMS: list[str] = []  # entries that failed in the last fetch; the pipeline shows them in the run notes
 WORKERS = 8  # feeds read at the same time; each company is a different site, so this stays polite
 STOP = {"werkstudent", "working", "student", "junior", "senior", "intern", "praktikant", "m/w/d", "and", "und"}
@@ -133,6 +133,17 @@ def smartrecruiters(identifier: str, country: str = "") -> list[dict]:
     return out
 
 
+def workable(account: str) -> list[dict]:
+    data = request_json(f"https://apply.workable.com/api/v1/widget/accounts/{account}", params={"details": "true"})
+    out = []
+    for j in data.get("jobs", []):
+        loc = ", ".join(x for x in (j.get("city"), j.get("country")) if x)
+        out.append({"id": f"wl-wk-{account}-{j['shortcode']}", "title": j.get("title") or "", "company": data.get("name") or account,
+                    "location": loc, "remote": bool(j.get("telecommuting")), "url": j.get("url") or "",
+                    "description": strip_html(j.get("description")), "posted_at": _date(j.get("published_on") or j.get("created_at"))})
+    return out
+
+
 def _sr_description(job: dict) -> None:
     if job.get("_detail"):
         try:
@@ -156,6 +167,8 @@ def parse_careers_url(url: str) -> str | None:
         (r"jobs\.ashbyhq\.com/([\w.%-]+)", "ashby"),
         (r"([\w-]+)\.jobs\.personio\.(?:de|com)", "personio"),
         (r"(?:jobs|careers)\.smartrecruiters\.com/([\w-]+)", "smartrecruiters"),
+        (r"apply\.workable\.com/(?!j/|api/)([\w-]+)", "workable"),
+        (r"//(?!apply\.|www\.)([\w-]+)\.workable\.com", "workable"),
     ]
     for rx, system in rules:
         m = re.search(rx, url or "", re.I)
@@ -217,7 +230,7 @@ def fetch_company(entry: str, country: str = "") -> list[dict]:
     slug = slug.strip()
     if system == "smartrecruiters":
         return smartrecruiters(slug, country)
-    return {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "personio": personio}[system](slug)
+    return {"greenhouse": greenhouse, "lever": lever, "ashby": ashby, "personio": personio, "workable": workable}[system](slug)
 
 
 def starter_entries() -> list[str]:
@@ -257,7 +270,7 @@ def fetch(settings) -> list[dict]:
             if entry in starter_only:
                 starter_failed += 1  # companies switch hiring systems; one summary line is enough
             else:
-                problems.append(f"{entry}: {err}")
+                problems.append(f"{entry}: {friendly_error(err)}")
             continue
         for j in jobs:
             if not title_matches(j["title"], rules):

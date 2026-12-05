@@ -256,7 +256,7 @@ def _run(settings, db: DB, tailor: bool) -> dict:
         try:
             job.update(score_job(job, profile, use, taste, skip_de, my_de, tol))
         except Exception as e:
-            problems.append(f"scoring {job['id']}: {e}")
+            problems.append(f"scoring {job['id']}: {friendly_error(e)}")
             continue
         progress.emit("job", **card, match=job.get("match") or 0, have=list(job.get("skills") or [])[:5],
                       miss=list(job.get("gap_tags") or [])[:4],
@@ -279,7 +279,7 @@ def _run(settings, db: DB, tailor: bool) -> dict:
                 res = tailor_job(job, profile, out_root, llm, t.get("make_pdf", True), t.get("letter_language", "auto"), my_de,
                                  t.get("cv_style", "modern"))
             except Exception as e:
-                problems.append(f"tailoring {job['id']}: {e}")
+                problems.append(f"tailoring {job['id']}: {friendly_error(e)}")
                 continue
             db.mark_ready(job["id"], res["folder"], f"Your experience shows {res['coverage']}% of the tools the ad names", res["cv_style"])
             docs += len(res["files"])
@@ -294,7 +294,7 @@ def _run(settings, db: DB, tailor: bool) -> dict:
             try:
                 db.update_job(job["id"], {"prep": make_prep(job, profile, llm)})
             except Exception as e:
-                problems.append(f"prep {job['id']}: {e}")
+                problems.append(f"prep {job['id']}: {friendly_error(e)}")
 
     gmail_changes = []
     if settings["gmail"].get("enabled"):
@@ -303,7 +303,7 @@ def _run(settings, db: DB, tailor: bool) -> dict:
             from .gmail_sync import sync
             gmail_changes = sync(db, settings.home, settings["gmail"].get("lookback_days", 3), settings=settings)
         except Exception as e:
-            problems.append(f"gmail: {e}")
+            problems.append(f"gmail: {friendly_error(e)}")
 
     for c in gmail_changes:
         progress.emit("mail", company=c.get("company", ""), to=c.get("to", ""))

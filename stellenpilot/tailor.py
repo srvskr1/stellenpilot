@@ -13,6 +13,8 @@ Method credit: inspired by varunr89/resume-tailoring-skill (MIT), see NOTICE.md.
 """
 from __future__ import annotations
 
+from .http import friendly_error
+
 import re
 import shutil
 import subprocess
@@ -197,7 +199,7 @@ def make_plan(job: dict, profile: dict, llm=None) -> dict:
             got = llm.complete_json(PLAN_SYSTEM, user, max_tokens=1200)
             plan.update({k: got[k] for k in ("headline_index", "summary", "skill_groups", "experience", "projects") if k in got})
         except Exception as e:  # fall back to the keyword plan, never block the run
-            plan["note"] = f"LLM plan failed, used keyword plan: {e}"
+            plan["note"] = f"The AI plan failed ({friendly_error(e)}), so a keyword plan was used."
     plan = _valid_plan(plan, profile)
     bad = unsupported_claims(plan["summary"], profile, job)
     if bad:
@@ -461,7 +463,7 @@ def letter_body(job: dict, profile: dict, plan: dict, llm=None, lang: str = "en"
         try:
             body = str(llm.complete_json(LETTER_SYSTEM_DE if lang == "de" else LETTER_SYSTEM, user, max_tokens=900).get("body") or "")
         except Exception as e:
-            return template, f"LLM letter failed ({e}), template used."
+            return template, f"The AI letter failed ({friendly_error(e)}), so the template was used."
         bad = unsupported_claims(body, profile, job)
         progress.emit("draft", n=n, sentences=sentence_checks(body, profile, job), bad=bad)
         if body and not bad:

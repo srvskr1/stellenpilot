@@ -1,6 +1,8 @@
 """Score jobs against the profile: an LLM when configured, keyword overlap otherwise."""
 from __future__ import annotations
 
+from .http import friendly_error
+
 import re
 from collections import Counter
 from datetime import date, timedelta
@@ -188,7 +190,7 @@ def score_job(job: dict, profile: dict, llm=None, taste: str = "", skip_german: 
             result = llm_score(llm, job, profile, taste)
         except Exception as e:  # a local model can time out or return broken JSON
             result = keyword_score(job, profile)
-            result["why"] = f"{result['why']} (AI scoring failed: {str(e)[:80]}; keyword score used)"
+            result["why"] = f"{result['why']} (AI scoring failed: {friendly_error(e)[:120]}; keyword score used)"
     else:
         result = keyword_score(job, profile)
     if not level and result.pop("_german", False):

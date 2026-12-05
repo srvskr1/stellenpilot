@@ -84,6 +84,7 @@ All checked live on 10 October 2026. None needs a key.
 | Ashby | `https://api.ashbyhq.com/posting-api/job-board/{name}` | https://developers.ashbyhq.com/docs/public-job-posting-api |
 | Personio | `https://{company}.jobs.personio.de/xml` | Personio's FAQ: no credentials needed. Some companies disable the hosted job page, so the job link may not open even though the feed works. |
 | SmartRecruiters | `https://api.smartrecruiters.com/v1/companies/{id}/postings` | Public Posting API. An unknown company id returns zero jobs, not an error, so check `stellenpilot watch` output. |
+| Workable | `https://apply.workable.com/api/v1/widget/accounts/{account}?details=true` | Public widget feed behind Workable's embeddable job list, checked live on 5 December 2026. An unknown account returns 404. Not part of the starter list yet. |
 
 ## German level phrases
 

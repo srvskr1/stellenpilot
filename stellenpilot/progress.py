@@ -9,6 +9,8 @@ One person uses one dashboard, so a small in-memory table keyed by task name is 
 """
 from __future__ import annotations
 
+from .http import friendly_error
+
 import threading
 import time
 from contextlib import contextmanager
@@ -44,7 +46,7 @@ def track(task: str, label: str = "", exclusive: bool = True):
         yield
     except Exception as e:
         with _lock:
-            _tasks[task]["error"] = str(e)[:300]
+            _tasks[task]["error"] = friendly_error(e)[:300]
         raise
     finally:
         _current.task = prev
