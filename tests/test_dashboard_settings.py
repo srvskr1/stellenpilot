@@ -142,14 +142,17 @@ class LanguageTest(unittest.TestCase):
 
 
 class TodayPageTest(unittest.TestCase):
-    def test_today_keeps_actions_and_office_on_top_and_the_rest_under_more(self):
+    def test_today_opens_with_the_job_hunt_and_keeps_actions_above_more(self):
         html = (Path(__file__).parents[1] / "stellenpilot" / "web" / "index.html").read_text(encoding="utf-8")
         page = html[html.index('id="page-home"'):html.index('id="page-jobs"')]
         more = page[page.index('id="moreSec"'):]
-        for inside in ('id="fresh"', 'id="todaySec"', 'id="ins-h"'):
+        for inside in ('id="fresh"', 'id="todaySec"'):
             self.assertIn(inside, more)
-        for on_top in ('id="strip"', 'id="ready"', 'id="soon"', 'id="office"'):
+        for on_top in ('id="strip"', 'id="hunt"', 'id="ready"', 'id="soon"', 'id="office"', 'id="hunt2"'):
             self.assertLess(page.index(on_top), page.index('id="moreSec"'))
+        # the job hunt opens the page: numbers, apply next and the CV gaps before the office and the lists
+        self.assertLess(page.index('id="strip"'), page.index('id="hunt"'))
+        self.assertLess(page.index('id="hunt"'), page.index('id="office"'))
         self.assertIn(">Today</a>", html)
         self.assertIn('"Today":"Heute"', html)
 
