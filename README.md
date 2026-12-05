@@ -1,6 +1,8 @@
 # Stellenpilot
 
-**Every morning it finds new jobs, scores them against your CV and writes a tailored CV and cover letter for the best ones. Free, local, no account.**
+**Know where you stand in the job market.**
+
+Job analytics and AI job matching in one platform. Its agents find the jobs that fit you, show why your CV misses the others and write a CV and cover letter that only says what is true. Free, local, no account.
 
 [![PyPI](https://img.shields.io/pypi/v/stellenpilot)](https://pypi.org/project/stellenpilot/)
 [![Python](https://img.shields.io/pypi/pyversions/stellenpilot)](https://pypi.org/project/stellenpilot/)
@@ -43,6 +45,7 @@ Drop your CV, say what you want, press **Download** for the built in AI and swit
 ## Why try it
 
 * **Private.** The built in AI runs on your computer. Your CV never leaves it.
+* **Shows where you stand.** See where your applications stop, which German level jobs ask for, and which skill would unlock the most new matches.
 * **Honest.** A truth guard rejects any sentence your CV does not back up, and every score comes with your real gaps.
 * **Made for Germany.** 7 job boards plus about 200 company career pages, and it reads which German level an ad really needs. The app speaks English and German.
 * **You stay in control.** It never applies for you and never contacts a company.
