@@ -909,6 +909,112 @@ dialog::backdrop{overflow:hidden;overscroll-behavior:contain;background:none}
 .mksaved svg{width:18px;height:18px;flex:none}
 .gmnudge{display:flex;gap:10px;align-items:center;padding:10px 14px;margin-top:10px;border:1px dashed var(--border-strong);border-radius:10px;font-size:.875rem;color:var(--text-secondary)}
 .gmnudge svg{width:18px;height:18px;flex:none;color:var(--text-tertiary)}.gmnudge a{margin-left:auto;font-weight:600;white-space:nowrap}
+/* Your job hunt (dashboard-design skill: quiet surfaces, one accent, warm only for what needs you) */
+.hunt,.hunt2{display:flex;flex-direction:column;gap:16px;margin-bottom:28px;font-variant-numeric:tabular-nums}
+.hhd{display:flex;flex-wrap:wrap;align-items:center;gap:10px}.hhd h2{margin:0 auto 0 0;font-size:1.25rem}
+.hseg{display:inline-flex;background:var(--surface-alt);border-radius:10px;padding:3px}
+.hseg button,.htabs button{border:0;background:transparent;color:var(--text-tertiary);border-radius:8px;padding:0 12px;min-height:34px;font:500 .8125rem var(--f-ui);cursor:pointer}
+.hseg button[aria-pressed=true],.htabs button[aria-selected=true]{background:var(--surface);color:var(--text);box-shadow:var(--shadow-1)}
+.hpill{min-height:38px;padding:0 14px;border-radius:10px;border:1px solid var(--border);background:var(--surface);color:var(--text-secondary);font:500 .8125rem var(--f-ui);cursor:pointer}
+.hpill[aria-pressed=true]{background:var(--accent-soft);border-color:rgba(var(--accent-rgb),.3);color:var(--accent)}
+.hbox{background:var(--surface);border:1px solid var(--border);border-radius:16px}
+.hkpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--border)}
+.hk{border:0;border-right:1px solid var(--border);background:transparent;padding:8px;text-align:left;color:inherit;font:inherit;cursor:pointer}.hk:last-child{border-right:0}
+.hk>span{display:flex;flex-direction:column;gap:2px;height:100%;border-radius:12px;padding:10px 12px;transition:background .15s}
+.hk:hover>span{background:var(--surface-hover)}.hk[aria-pressed=true]>span{background:var(--accent-soft);box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.2)}
+.hk small{font-size:.8125rem;color:var(--text-tertiary)}.hk[aria-pressed=true] small{color:var(--text)}
+.hk b{font-size:1.625rem;font-weight:600;letter-spacing:-.03em;color:var(--text-secondary)}.hk[aria-pressed=true] b{color:var(--text)}
+.hk em{font-style:normal;font-size:.75rem;font-weight:500;min-height:18px;color:var(--text-tertiary)}.hk em.up{color:var(--ok-fg)}.hk em.down{color:var(--pill-rejected-fg)}.hk em i{font-style:normal;font-weight:400;color:var(--text-tertiary)}
+.hchart{padding:18px 20px 14px}
+.hhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px;margin-bottom:12px}.hhead small{color:var(--text-tertiary)}.hhead b{font-size:1.25rem}
+.hlg{margin-left:auto;display:flex;gap:14px;font-size:.75rem;color:var(--text-tertiary)}.hlg span{display:inline-flex;align-items:center;gap:6px}
+.hlg i{width:10px;height:10px;border-radius:3px}.hlg .a{background:rgba(var(--accent-rgb),.25);box-shadow:inset 0 2px 0 var(--accent)}.hlg .p{border:1.5px dashed #98A2B3}
+.hplotw{display:grid;grid-template-columns:32px minmax(0,1fr);gap:8px;height:200px}
+.hy{display:flex;flex-direction:column;justify-content:space-between;font-size:.6875rem;color:var(--text-tertiary);text-align:right}.hy span{line-height:1}
+.hplot{display:flex;align-items:flex-end;gap:6px;border-bottom:1px solid var(--border);background:repeating-linear-gradient(to top,transparent 0 calc(25% - 1px),var(--surface-alt) calc(25% - 1px) 25%)}
+.hplot button{flex:1;height:100%;position:relative;border:0;padding:0;background:transparent;cursor:pointer}
+.hplot i{position:absolute;bottom:0;border-radius:6px 6px 2px 2px;transition:height .35s var(--ease-in-out)}
+.hplot .g{left:0;right:0;border:1.5px dashed #98A2B3;border-bottom:0}.hplot .b{left:16%;right:16%;background:rgba(var(--accent-rgb),.25);box-shadow:inset 0 3px 0 var(--accent)}
+.hplot .b.now{background:rgba(var(--accent-rgb),.06);border:1.5px dashed var(--accent);box-shadow:none}.hplot .b.dim{opacity:.4}
+.hplot button[aria-pressed=true] .b{background:rgba(var(--accent-rgb),.4)}
+.hxl{display:grid;grid-template-columns:32px minmax(0,1fr);gap:8px;margin-top:6px}.hxl>div{display:flex;gap:6px;font-size:.6875rem;color:var(--text-tertiary)}.hxl span{flex:1;min-width:0;text-align:center;white-space:nowrap}
+.hcol{display:flex;flex-direction:column;gap:16px;min-width:0}
+.hres{margin:0 0 12px;padding:10px 12px;border-radius:10px;background:#F5F8FF;font-size:.8125rem;color:var(--text-secondary)}.hres b{color:var(--accent-hover);font-weight:600}
+.hcard.l .hres{margin:6px 12px 8px}.hres.g{background:#F3FBF7}.hres .up{color:var(--ok-fg)}
+.hchip{font-size:.75rem;padding:2px 10px;border-radius:999px;background:var(--surface-alt);color:var(--text-secondary);cursor:help}
+.hfc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px;align-items:center}
+.hfcl{background:#F5F8FF;border-radius:14px;padding:16px 18px;box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.1);display:grid;gap:4px}
+.hfcl small{font-size:.8125rem;color:var(--text-tertiary)}.hfcl p{margin:0;display:flex;align-items:baseline;gap:8px}.hfcl p b{font-size:2.5rem;font-weight:600;letter-spacing:-.03em;color:var(--accent-hover);line-height:1.1}
+.hfcl label{display:grid;gap:2px;margin-top:12px;font-size:.8125rem;color:var(--text-secondary)}.hfcl label>span{display:flex;justify-content:space-between}.hfcl input{accent-color:var(--accent);width:100%;min-height:28px}
+.hfcl em{justify-self:start;margin-top:8px;font-style:normal;font-size:.8125rem;font-weight:500;color:var(--ok-fg);background:var(--ok-bg);padding:3px 10px;border-radius:999px}.hfcl em.down{color:var(--low-fg);background:var(--low-bg)}
+.hhist{height:120px;display:flex;align-items:flex-end;gap:3px;border-bottom:1px solid var(--border)}.hhist i{flex:1;border-radius:3px 3px 0 0;background:var(--border)}.hhist i.in{background:rgba(var(--accent-rgb),.55)}.hhist i.m{background:var(--accent)}
+.hhx{display:flex;justify-content:space-between;font-size:.6875rem;color:var(--text-tertiary);margin-top:6px}
+.hseg button:disabled{opacity:.45;cursor:not-allowed}
+.hx1.top{background:#FAFBFF}.hwhy{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;color:var(--accent-hover)}.hwhy svg{width:14px;height:14px}
+.hfit{flex:none;align-self:center;font-size:.8125rem;color:var(--accent-hover);background:var(--accent-soft);padding:2px 8px;border-radius:999px}
+.hbasis{margin:0;padding:10px 12px 4px;font-size:.75rem;color:var(--text-tertiary)}
+.hrs{display:grid;grid-template-columns:96px 1fr auto;align-items:center;gap:12px;margin-bottom:14px}.hrs>span:first-child{font-weight:500}
+.hsp{display:flex;align-items:flex-end;gap:2px;height:26px}.hsp i{flex:1;border-radius:2px;background:#D0D5DD}.hrs.rise .hsp i{background:rgba(6,118,71,.45)}.hrs.fall .hsp i{background:rgba(180,35,24,.35)}
+.hrd{display:flex;flex-direction:column;align-items:flex-end;gap:1px}.hrd b{font-size:.875rem;color:var(--text-tertiary)}.hrd small{font-size:.6875rem;color:var(--text-tertiary)}
+.hrs.rise .hrd b,.hrs.rise .hrd small{color:var(--ok-fg)}.hrs.fall .hrd b,.hrs.fall .hrd small{color:var(--pill-rejected-fg)}
+.hci{display:grid;grid-template-columns:minmax(40px,1fr) 34px 64px;align-items:center;gap:8px;text-align:left!important}.hci b{text-align:right}.hci small{font-size:.75rem;color:var(--text-tertiary)}
+.hcit{position:relative;height:20px}.hcit:before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:var(--surface-alt)}
+.hcit .avg{position:absolute;top:0;bottom:0;border-left:1.5px dashed #98A2B3}.hcit .wh{position:absolute;top:8px;height:4px;border-radius:2px;background:rgba(var(--accent-rgb),.25)}
+.hcit .dot{position:absolute;top:4px;width:12px;height:12px;border-radius:50%;background:var(--accent);border:2px solid var(--surface);box-shadow:0 0 0 1px var(--accent);transform:translateX(-50%)}
+.hbr.best{background:#F5F8FF;border-radius:10px;box-shadow:inset 0 0 0 1px rgba(var(--accent-rgb),.12)}
+.hlgd{margin:0;padding:10px 12px 0;font-size:.75rem;color:var(--text-tertiary);display:flex;gap:16px;flex-wrap:wrap}.hlgd i{display:inline-block;width:14px;border-top:1.5px dashed #98A2B3;margin-right:6px;vertical-align:middle}.hgrow{display:grid;gap:16px}
+.hgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.hgrid.g75{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}.hgrid.g32{grid-template-columns:minmax(0,3fr) minmax(0,2fr);align-items:center}
+.hcard{padding:18px 20px}.hcard.l{padding:8px}.hct{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:12px}.hcard.l .hct{padding:10px 12px 2px;margin:0}
+.hct h3{margin:0;font-size:.9375rem;font-weight:600}.hct>span{font-size:.8125rem;color:var(--text-tertiary)}
+.hmut{margin:0 0 14px;font-size:.8125rem;color:var(--text-tertiary)}.hempty{padding:12px}
+.hx1{display:flex;align-items:flex-start;gap:12px;padding:12px;border-top:1px solid var(--surface-alt)}
+.hring{width:46px;height:46px;flex:none;border-radius:50%;display:grid;place-items:center;font-weight:600;font-size:.9375rem;color:var(--text-secondary);
+  background:radial-gradient(var(--surface) 62%,transparent 63%),conic-gradient(#667085 calc(var(--p)*1%),var(--border) 0)}
+.hring.hi{color:var(--accent);background:radial-gradient(var(--surface) 62%,transparent 63%),conic-gradient(var(--accent) calc(var(--p)*1%),var(--border) 0)}
+.hx1 .hb{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}.ht{display:flex;align-items:baseline;gap:10px}.ht .linkbtn{font-weight:500;text-align:left;color:var(--text)}
+.hs{font-size:.8125rem;color:var(--text-tertiary)}.hc{display:flex;flex-wrap:wrap;gap:4px}
+.hc i{font-style:normal;font-size:.75rem;padding:1px 8px;border-radius:999px;background:var(--accent-soft);color:var(--accent-hover)}.hc i.gap{background:transparent;border:1px dashed var(--border-strong);color:var(--text-tertiary)}
+.hage{margin-left:auto;flex:none;font-size:.8125rem;color:var(--text-tertiary)}.hage.late{color:var(--low-fg);background:var(--low-bg);font-weight:500;padding:1px 8px;border-radius:999px}
+.ha{flex:none;align-self:center}
+.hw{display:grid;grid-template-columns:1fr auto;gap:6px 8px;margin-bottom:14px}.hw b{font-weight:600}.hw .hbar{grid-column:1/-1}
+.hbar{display:block;height:10px;border-radius:4px;background:var(--surface-alt);position:relative;overflow:hidden}.hbar.tall{height:22px;border-radius:6px}.hbar.big{height:12px}
+.hbar i{position:absolute;inset:0 auto 0 0;border-radius:inherit;background:rgba(var(--accent-rgb),.22);box-shadow:inset -3px 0 0 var(--accent);transition:width .3s var(--ease-out)}
+.hbar i.off{background:var(--border-strong);box-shadow:none}.hbar i.now{background:#98A2B3;box-shadow:none}
+.hgl{display:grid;gap:2px}.hgl label{display:grid;grid-template-columns:22px minmax(80px,140px) 1fr 52px;align-items:center;gap:12px;min-height:44px;cursor:pointer}
+.hgl input{width:18px;height:18px;margin:0;accent-color:var(--accent)}.hgl b{text-align:right}.hgl small{font-size:.75rem;color:var(--text-tertiary);margin-top:4px}
+.hproj{background:var(--surface-hover);border-radius:12px;padding:18px;display:grid;gap:10px}.hproj small{font-size:.8125rem;color:var(--text-tertiary)}
+.hproj p{margin:0;display:flex;align-items:baseline;gap:10px}.hproj p b{font-size:1.875rem;font-weight:600;letter-spacing:-.03em}.hproj p span{font-size:.8125rem;color:var(--text-tertiary)}.hproj em{font-style:normal;font-size:.8125rem;font-weight:500;color:var(--ok-fg)}
+.happs{list-style:none;margin:0;padding:0 12px 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+.happs li{display:grid;grid-template-columns:22px 32px minmax(0,1fr) auto 40px;align-items:center;gap:12px;min-height:56px;border-bottom:1px solid var(--surface-alt)}
+.hn{font-size:.8125rem;color:var(--text-tertiary)}.hav{width:32px;height:32px;border-radius:8px;background:var(--accent-soft);color:var(--accent-hover);display:grid;place-items:center;font-weight:600;font-size:.8125rem}
+.happs .hb{min-width:0;display:flex;flex-direction:column}.happs .linkbtn{font-weight:500;color:var(--text);text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.happs .hs{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hm{text-align:right;font-weight:600}
+.hst{display:inline-flex;align-items:center;gap:6px;font-size:.8125rem;white-space:nowrap;color:var(--text-secondary)}.hst .hage{margin-left:4px}
+.hst>i{width:9px;height:9px;border-radius:50%;border:2px solid var(--text-tertiary)}.hst.interview>i,.hst.offer>i{border:0;background:var(--accent)}.hst.interview,.hst.offer{color:var(--accent);font-weight:500}
+.hst.rejected>i{border:0;border-radius:1px;height:2px;background:#98A2B3}.hst.rejected{color:var(--text-tertiary)}
+.hfun{list-style:none;margin:0;padding:0;display:grid;gap:12px}.hfun li{display:grid;grid-template-columns:80px 1fr 84px;align-items:center;gap:12px}.hfun li>span:last-child{text-align:right}.hfun small{color:var(--text-tertiary)}
+.hseg2{display:flex;gap:4px;height:28px}.hseg2 i{border-radius:6px}.hseg2 i.hatch{background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.35) 0 2px,transparent 2px 6px)}
+.hdl{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px 16px;margin-top:16px}.hdl span{display:flex;align-items:center;gap:8px;font-size:.8125rem;color:var(--text-secondary)}
+.hdl i{width:10px;height:10px;border-radius:3px;flex:none}.hdl b{margin-left:auto;color:var(--text)}
+#hDe .hmut{margin:16px 0 0}.hmut .in{color:var(--accent)}.hmut .out{color:var(--low-fg)}
+.htabs{display:inline-flex;background:var(--surface-alt);border-radius:10px;padding:3px}
+.hbr{display:grid;grid-template-columns:minmax(96px,1.2fr) minmax(0,1.6fr) 64px 64px minmax(180px,2fr);gap:12px;align-items:center;min-height:44px;border-bottom:1px solid var(--surface-alt);padding:0 12px}
+.hbr>*:nth-child(n+3){text-align:right}.hbr.hh{min-height:32px;font-size:.75rem;color:var(--text-tertiary)}.hbr .few{color:var(--text-tertiary)}
+.hheat{display:grid;grid-template-columns:120px repeat(7,minmax(0,1fr));gap:5px;font-size:.75rem}
+.hheat .hd{text-align:center;color:var(--text-tertiary)}.hheat .hr{align-self:center;font-size:.8125rem;color:var(--text-secondary);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hcell{height:32px;border-radius:8px;display:grid;place-items:center;font-weight:500;background:rgba(var(--accent-rgb),var(--a))}
+.eline{position:fixed;left:248px;right:0;bottom:0;z-index:20;display:flex;align-items:center;gap:12px;min-height:56px;padding:8px clamp(16px,4vw,56px);background:var(--pill-rejected-bg);border-top:1px solid #FECDCA;color:#7A271A}
+.eline svg{width:18px;height:18px;flex:none}.eline p{margin:0;flex:1;min-width:0}.eline .btn{flex:none}
+.eline .x{width:40px;height:40px;flex:none;border:0;border-radius:8px;background:transparent;color:inherit;display:grid;place-items:center;cursor:pointer}
+@media (max-width:1100px){.eline{left:216px}}
+@media (max-width:760px){.hkpis{grid-template-columns:repeat(2,minmax(0,1fr))}.hk{border-bottom:1px solid var(--border)}
+  .hgrid,.hgrid.g75,.hgrid.g32,.happs{grid-template-columns:1fr}.hcard{padding:16px}
+  .hx1{flex-wrap:wrap}.hx1 .hb{flex:1 1 calc(100% - 58px)}.ha{width:100%;padding-left:58px}.ha .btn{width:100%}
+  .hbr{grid-template-columns:minmax(76px,1fr) 40px minmax(150px,2.4fr);gap:8px;padding:0 8px}.hbr>:nth-child(2),.hbr>:nth-child(3){display:none}.hfc{grid-template-columns:1fr}.hci{grid-template-columns:minmax(30px,1fr) 32px 58px}.hheat{grid-template-columns:84px repeat(7,minmax(0,1fr));gap:4px}
+  .eline{left:0;bottom:calc(57px + env(safe-area-inset-bottom,0px));flex-wrap:wrap;row-gap:4px}.eline p{flex:1 1 calc(100% - 100px)}.eline .x{order:2}.eline .btn{order:3;margin-left:30px}.hlg{margin-left:0}
+  .hxl span{overflow:hidden}.hxl span.odd{visibility:hidden}
+  .happs li{grid-template-columns:22px 32px minmax(0,1fr) 36px;row-gap:2px;padding:8px 0}.happs .hst{grid-column:3;grid-row:2;flex-wrap:wrap}.happs .hm{grid-column:4;grid-row:1/3}.happs .hn,.happs .hav{grid-row:1/3}}
+@media (prefers-reduced-motion:reduce){.hplot i,.hbar i,.hk>span{transition:none}}
 </style>
 </head>
 <body>
@@ -1128,17 +1234,27 @@ dialog::backdrop{overflow:hidden;overscroll-behavior:contain;background:none}
       <div class="upd" id="upd" role="status" hidden></div>
       <p class="runmsg" id="runMsg" role="status"></p>
       <div class="box strip" id="strip" role="status"><span class="muted">No search yet. Press Search now to find your first jobs.</span></div>
-      <section aria-labelledby="off-h">
+      <section class="hunt" id="hunt" aria-labelledby="hunt-h">
+        <div class="hhd"><h2 id="hunt-h">Your job hunt</h2><div class="hseg" id="hRange" role="group" aria-label="Range"></div><button type="button" class="hpill" id="hCmp" aria-pressed="true">Compare</button></div>
+        <div class="hbox"><div class="hkpis" id="hKpis"></div>
+          <div class="hchart"><div class="hhead" id="hHead" aria-live="polite"></div>
+            <div class="hplotw"><div class="hy" id="hY" aria-hidden="true"></div><div class="hplot" id="hPlot"></div></div>
+            <div class="hxl" aria-hidden="true"><span></span><div id="hX"></div></div></div></div>
+        <section class="hbox hcard" aria-labelledby="hfc-h"><div class="hct"><h3 id="hfc-h">When could an offer come</h3><span class="hchip" id="hFcEst">Estimate</span></div><div class="hfc" id="hFc"></div></section>
+        <div class="hgrid g75">
+          <section class="hbox hcard l" aria-labelledby="hn-h"><div class="hct"><h3 id="hn-h">Apply next <span class="hs" id="hnCnt"></span></h3><div class="hseg" id="hMode" role="group" aria-label="Order"></div></div><p class="hres" id="hNextRes" hidden></p><div id="hNext"></div><p class="hbasis" id="hNextBasis"></p></section>
+          <div class="hcol"><section class="hbox hcard" aria-labelledby="hr-h"><div class="hct"><h3 id="hr-h">Skills in demand</h3><span>Share of matches · 12 weeks</span></div><p class="hres g" id="hRiseRes" hidden></p><div id="hRise"></div></section>
+          <section class="hbox hcard" aria-labelledby="hw-h"><div class="hct"><h3 id="hw-h">Why your CV misses jobs</h3></div><p class="hmut" id="hwN" title="Jobs Stellenpilot found that scored under your match line. A job can have more than one reason."></p><div id="hWhy"></div></section></div>
+        </div>
+        <section class="hbox hcard" aria-labelledby="hg-h"><div class="hct"><h3 id="hg-h">Grow your market value</h3><span>Tick what you would learn</span></div><div class="hgrid g32" id="hGrow"></div></section>
+      </section>
+      <section aria-labelledby="off-h" id="offSec">
         <div class="sechead"><h2 id="off-h">Agent office</h2><span class="offpill" id="off-state">Loading</span></div>
         <p id="off-note"></p>
         <div class="offprog" id="offProg" hidden><div class="optrack" id="offBar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="Search progress"><i class="opfill"></i><span class="opbot" id="offBot"><b id="offEta"></b><svg viewBox="0 0 32 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g class="run"><g class="fig"><circle cx="19" cy="6" r="4"/><path d="M18 10 14 24"/><path class="a1" d="M16.6 14 21 19l3.5-3"/><path class="a2" d="M16.6 14 12 18.5 8.5 16.5"/><path class="l1" d="M14 24l4.5 7-2 7"/><path class="l2" d="M14 24l-4 7-5 3.5"/></g></g><g class="dust" stroke="none" fill="currentColor"><circle cx="9" cy="38" r="1.8"/><circle cx="6" cy="37" r="1.3"/></g><g class="sweat" stroke="none" fill="currentColor"><path d="M12 1c1.6 2 1.6 3.6 0 4-1.6-.4-1.6-2 0-4z"/><path d="M9 6c1.2 1.5 1.2 2.7 0 3-1.2-.3-1.2-1.5 0-3z"/></g></svg></span><ol class="opsteps" id="offSteps"><li data-s="collect" style="left:25%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></i><span>Sources</span></li><li data-s="score" style="left:50%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></i><span>Scoring</span></li><li data-s="tailor" style="left:85%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></i><span>CV + letters</span></li><li data-s="gmail" style="left:100%"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></i><span>Email</span></li></ol></div></div>
         <div class="offwrap"><div class="office" id="office" role="img" aria-label="Agent office"></div><aside class="lv-paper" id="lvPaper" aria-hidden="true"></aside></div>
         <div class="lv-cnt" id="lvCnt"></div>
         <div class="lv-src" id="lvSrc"></div>
-      </section>
-      <section aria-labelledby="af-h" id="afSec" hidden>
-        <div class="sechead"><h2 id="af-h">Apply first</h2><span>Good matches you could lose soon</span></div>
-        <div class="box af" id="applyFirst"></div>
       </section>
       <section aria-labelledby="ready-h">
         <div class="sechead"><h2 id="ready-h">Ready to apply</h2><span>Read your documents, then send them yourself</span></div>
@@ -1156,21 +1272,20 @@ dialog::backdrop{overflow:hidden;overscroll-behavior:contain;background:none}
           <p class="sw-msg" id="swMsg" role="status" aria-atomic="true"></p>
         </div>
       </section>
-      <details class="history more" id="moreSec"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><span>More</span><span class="cnt">Newest matches, insights</span></summary>
+      <section class="hunt2" id="hunt2" aria-label="Your applications and the market">
+        <section class="hbox hcard l" aria-labelledby="ha-h"><div class="hct"><h3 id="ha-h">Applications ranked <span class="hs" id="haCnt"></span></h3><div class="hseg" id="hSort" role="group" aria-label="Rank by"></div></div><ol class="happs" id="hApps"></ol></section>
+        <div class="hgrid">
+          <section class="hbox hcard" aria-labelledby="hf-h"><div class="hct"><h3 id="hf-h">Where applications stop</h3></div><ol class="hfun" id="hFun" role="img"></ol></section>
+          <section class="hbox hcard" aria-labelledby="hde-h"><div class="hct"><h3 id="hde-h">German asked for</h3><span id="hDeMe"></span></div><div id="hDe"></div></section>
+        </div>
+        <section class="hbox hcard l" aria-labelledby="hbr-h"><div class="hct"><h3 id="hbr-h">Breakdown</h3><div class="htabs" id="hTabs" role="tablist" aria-label="Break down by"></div></div><p class="hres" id="hBrRes" hidden></p><div id="hBr" role="table" aria-label="Breakdown"></div></section>
+        <section class="hbox hcard" aria-labelledby="hp-h"><div class="hct"><h3 id="hp-h">When jobs are posted</h3><span>Matches</span></div><div class="hheat" id="hHeat"></div></section>
+      </section>
+      <details class="history more" id="moreSec"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><span>More</span><span class="cnt">Newest matches</span></summary>
         <section aria-labelledby="new-h"><div class="sechead"><h2 id="new-h">Newest matches</h2><a href="#jobs" id="seeAll"></a></div><div class="box rows" id="fresh"></div></section>
       <section aria-labelledby="today-h" id="todaySec" hidden>
         <div class="sechead"><h2 id="today-h">Also needs a look</h2><span id="today-count"></span></div>
         <div class="panel" id="today"></div>
-      </section>
-      <section aria-labelledby="ins-h">
-        <div class="sechead"><h2 id="ins-h">Insights</h2><span>What works and what to learn next</span></div>
-        <div class="insights ins">
-          <article class="panel ic c-wide" style="--i:0"><header class="ih"><div><h3>Where your applications stop</h3></div></header><div id="diag"></div></article>
-          <article class="panel ic" style="--i:1"><header class="ih"><div><h3>Hidden German</h3></div></header><div id="deRing"></div></article>
-          <article class="panel ic c-wide" style="--i:2"><header class="ih"><div><h3>What to learn next</h3><p class="hint">Jobs from the last 90 days this skill would lift over your match line.</p></div></header><div id="gapsBox"></div></article>
-          <article class="panel ic wk" style="--i:3"><header class="ih"><div><h3>Weekly summary</h3></div></header><div id="weekly"><p class="muted">The first weekly summary arrives on Sunday evening.</p></div></article>
-          <article class="panel ic c-full" style="--i:4"><header class="ih"><div><h3>Reply rate by channel</h3><p class="hint">Replies count interviews, offers and rejections out of applications sent.</p></div></header><div id="chan"></div></article>
-        </div>
       </section>
       </details>
       <details class="history"><summary><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg><span>Search history</span><span class="cnt" id="runsCount"></span></summary>
@@ -1330,6 +1445,7 @@ dialog::backdrop{overflow:hidden;overscroll-behavior:contain;background:none}
   </div>
   <p class="wfoot">Stellenpilot never applies for you and never contacts companies.</p>
 </dialog>
+<div class="eline" id="eline" role="alert" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg><p id="elineTx"></p><button type="button" class="btn sec" id="elineFix">Try again</button><button type="button" class="x" id="elineX" aria-label="Close"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
 <div class="toast" id="toast" hidden></div>
 <dialog class="mkov" id="mockOv" aria-label="Mock interview"><div class="mkbox" id="mockBox"></div></dialog>
 <footer class="credits">Job data from <a href="https://www.arbeitsagentur.de/jobsuche/" target="_blank" rel="noopener">Bundesagentur für Arbeit</a>, <a href="https://www.arbeitnow.com" target="_blank" rel="noopener">Arbeitnow</a>, <a href="https://www.adzuna.de" target="_blank" rel="noopener">The Adzuna API</a>, <a href="https://theirstack.com" target="_blank" rel="noopener">TheirStack</a>, <a href="https://jobicy.com" target="_blank" rel="noopener">Jobicy</a>, <a href="https://www.workingstudentjobs.de" target="_blank" rel="noopener">workingstudentjobs.de</a> and <a href="https://remotive.com" target="_blank" rel="noopener">Remotive</a>, depending on which sources you enable.</footer>
@@ -1346,6 +1462,8 @@ const LANG=UI_CHOICE==="de"||(UI_CHOICE==="auto"&&/^de\b/i.test(navigator.langua
 document.documentElement.lang=LANG;
 const LOC=LANG==="de"?"de-DE":"en-GB";
 const DE={
+"Applications a week":"Bewerbungen pro Woche","Best fit for your CV":"Passt am besten zu deinem Lebenslauf","By match":"Nach Passung","Clear fall":"Klar fallend","Clear rise":"Klar steigend","Few applications means a wide range":"Wenige Bewerbungen heißt große Spanne","For you":"Für dich","How likely you keep it, from your swipes":"Wie wahrscheinlich du ihn behältst, aus deinen Wischgesten","Learned from {n} swipes: {l} kept, {p} passed":"Gelernt aus {n} Bewertungen: {l} behalten, {p} aussortiert","Like {n} you kept: {f}":"Wie {n}, die du behalten hast: {f}","Most likely":"Am wahrscheinlichsten","Most replies":"Die meisten Antworten","Needs 8 likes and 8 passes in Review new jobs. You have {l} and {p}.":"Braucht 8 Likes und 8 Absagen bei Neue Jobs prüfen. Du hast {l} und {p}.","No skill is clearly rising yet":"Noch steigt keine Fähigkeit klar","Order":"Reihenfolge","Rising now":"Steigt gerade","Share of matches · 12 weeks":"Anteil der Treffer · 12 Wochen","Skills in demand":"Gefragte Fähigkeiten","Skills in demand needs 6 weeks with matches.":"Gefragte Fähigkeiten braucht 6 Wochen mit Treffern.","Sorted by how well your CV fits":"Sortiert danach, wie gut dein Lebenslauf passt","Steady":"Gleichbleibend","The forecast needs 10 sent applications. You have {n}.":"Die Prognose braucht 10 verschickte Bewerbungen. Du hast {n}.","Too early":"Zu früh","Top pick for you":"Top Tipp für dich","Weeks until a first offer: most likely {m}, likely {a} to {b}":"Wochen bis zu einem ersten Angebot: am wahrscheinlichsten {m}, wahrscheinlich {a} bis {b}","When could an offer come":"Wann könnte ein Angebot kommen","You passed {n} like this: {f}":"Du hast {n} ähnliche aussortiert: {f}","likely {a} to {b} weeks":"wahrscheinlich {a} bis {b} Wochen","more German than you have":"mehr Deutsch als du hast","needs {s}":"braucht {s}","now":"jetzt","weeks":"Wochen","your average {p}":"dein Durchschnitt {p}","your pace now: {n}":"dein Tempo jetzt: {n}","{n} waiting":"{n} warten","{n} weeks later than at your pace":"{n} Wochen später als bei deinem Tempo","{n} weeks sooner than at your pace":"{n} Wochen früher als bei deinem Tempo","{n} wk":"{n} Wo.","{r} replies of {a} applications. Few applications pull the rate toward your average of {p}.":"{r} Antworten auf {a} Bewerbungen. Wenige Bewerbungen ziehen die Quote zu deinem Durchschnitt von {p}.","{r} simulated job hunts from your pace and your funnel ({s} sent, {i} interviews, {o} offers). Until 3 interviews have an answer, an offer rate of about 25% per interview is assumed.":"{r} simulierte Jobsuchen aus deinem Tempo und deinem Trichter ({s} verschickt, {i} Gespräche, {o} Angebote). Bis 3 Gespräche eine Antwort haben, wird eine Angebotsquote von etwa 25% pro Gespräch angenommen.","{s}: in {a}% of matches this week, {b}% 12 weeks ago":"{s}: in {a}% der Treffer diese Woche, {b}% vor 12 Wochen",
+"Interviews from applications sent in this range":"Gespräche aus Bewerbungen, die in diesem Zeitraum verschickt wurden","Average score of every job found":"Durchschnittliche Bewertung aller gefundenen Jobs","Copy follow-up":"Nachfrage kopieren","Estimate":"Schätzung","From the gaps in jobs of the last 90 days. Overlap between skills is taken out.":"Aus den Lücken in Jobs der letzten 90 Tage. Überschneidungen zwischen Fähigkeiten sind herausgerechnet.","Jobs a week each would lift over your line":"Jobs pro Woche, die jede über deine Linie heben würde","Jobs at or over your match line of {m}. This week is not finished.":"Jobs ab deiner Passungslinie von {m}. Diese Woche ist noch nicht vorbei.","Match score":"Passung","Matches":"Treffer","Matches a week":"Treffer pro Woche","No matches in this range yet.":"In diesem Zeitraum noch keine Treffer.","No new match over your line right now. The next search adds them here.":"Gerade kein neuer Treffer über deiner Linie. Die nächste Suche fügt sie hier hinzu.","No single skill would lift a job over your line yet.":"Noch keine einzelne Fähigkeit würde einen Job über deine Linie heben.","Open Settings":"Einstellungen öffnen","Period before":"Zeitraum davor","Reply":"Antwort","Skills to learn":"Fähigkeiten zum Lernen","This period":"Dieser Zeitraum","Too few jobs under your line in this range to tell.":"Zu wenige Jobs unter deiner Linie in diesem Zeitraum, um etwas zu sagen.","Week of {d}":"Woche vom {d}","You: {l}":"Du: {l}","above":"darüber","not finished":"nicht abgeschlossen","now {n}":"jetzt {n}","pts":"Pkt.","top {k} of {n}":"Top {k} von {n}","vs before":"zum Zeitraum davor","was {n}":"vorher {n}","within your level":"in deinem Niveau","{c} of {n} jobs":"{c} von {n} Jobs","{n} d":"{n} T","{n} jobs under your line":"{n} Jobs unter deiner Linie","{n} waiting · by match":"{n} warten · nach Passung","{n} weeks":"{n} Wochen","{r} replies of {a} applications":"{r} Antworten auf {a} Bewerbungen","{r} replies out of {a} applications":"{r} Antworten auf {a} Bewerbungen","New matches":"Neue Treffer","Reply rate":"Antwortquote","Average match":"Durchschnittliche Passung","Interviews":"Gespräche","Replied":"Geantwortet","A1–A2":"A1–A2","B1":"B1","B2":"B2","C1–C2":"C1–C2","Job type":"Jobart","Internship":"Praktikum","Part time":"Teilzeit","Stage":"Stufe","Waiting":"Wartezeit","Your job hunt":"Deine Jobsuche","Apply next":"Als Nächstes bewerben","Why your CV misses jobs":"Warum dein Lebenslauf Jobs verpasst","Grow your market value":"Steigere deinen Marktwert","Tick what you would learn":"Hake an, was du lernen würdest","Applications ranked":"Bewerbungen im Ranking","Where applications stop":"Wo Bewerbungen stehen bleiben","German asked for":"Verlangtes Deutsch","Breakdown":"Aufschlüsselung","When jobs are posted":"Wann Jobs erscheinen","Compare":"Vergleichen","Range":"Zeitraum","Rank by":"Sortieren nach","Break down by":"Aufschlüsseln nach","Jobs Stellenpilot found that scored under your match line. A job can have more than one reason.":"Jobs, die Stellenpilot gefunden hat und die unter deiner Passungslinie lagen. Ein Job kann mehrere Gründe haben.",
 "Cannot reach Stellenpilot. It may have closed; start it again.":"Stellenpilot ist nicht erreichbar. Vielleicht wurde es geschlossen; starte es neu.","Something went wrong":"Etwas ist schiefgelaufen",
 // navigation and page heads
 "Home":"Start","Today":"Heute","More":"Mehr","Newest matches, insights":"Neueste Treffer, Einblicke","Searching now":"Suche läuft","Starting the daily search":"Die tägliche Suche startet","Watch live":"Live zusehen","Searching":"Suche","searching":"sucht","new job":"neuer Job","new jobs":"neue Jobs","Asking {n} job sources":"Fragt {n} Jobquellen","{s} did not answer":"{s} hat nicht geantwortet","{s}: {n} jobs":"{s}: {n} Jobs","{s}: 1 job":"{s}: 1 Job","Shortlist {n}":"Auswahl {n}","Not a match {n}":"Passt nicht {n}","{n} jobs found in {s} sources":"{n} Jobs in {s} Quellen gefunden","{n} not reached":"{n} nicht erreicht","Review new jobs":"Neue Jobs ansehen","Swipe right if you like it, left if not.":"Wische nach rechts, wenn dir der Job gefällt, sonst nach links.","Job cards. Right arrow if you like the job, left arrow if not.":"Jobkarten. Pfeil rechts, wenn dir der Job gefällt, Pfeil links, wenn nicht.","I like this job":"Dieser Job gefällt mir","Undo":"Rückgängig","{a} of {b}":"{a} von {b}","German {l}":"Deutsch {l}","CV and cover letter ready":"Lebenslauf und Anschreiben fertig","{a} liked, {b} passed":"{a} gefallen dir, {b} nicht","The next AI scoring learns from these choices.":"Die nächste KI Bewertung lernt aus dieser Auswahl.","Your choices are saved. The scoring uses them once an AI model is set up in Settings.":"Deine Auswahl ist gespeichert. Die Bewertung nutzt sie, sobald in den Einstellungen ein KI Modell eingerichtet ist.","{c}: your CV and cover letter are under Ready to apply.":"{c}: Lebenslauf und Anschreiben findest du unter Bereit zum Bewerben.","{c}: noted as a job you like.":"{c}: als Job gemerkt, der dir gefällt.","{c}: noted as not for you.":"{c}: als nicht passend gemerkt.","Why not {c}? You can skip this.":"Warum nicht {c}? Du kannst das überspringen.","Too far":"Zu weit weg","Needs German":"Braucht Deutsch","Wrong role":"Falsche Stelle","Pay too low":"Zu wenig Gehalt","Not this company":"Nicht diese Firma","Got it. The AI scoring takes that into account from the next search.":"Verstanden. Die KI Bewertung berücksichtigt das ab der nächsten Suche.","Got it, saved.":"Verstanden, gespeichert.","Back to {c}.":"Zurück zu {c}.","Replay":"Noch einmal ansehen","Live search":"Suche live","Shortlist":"Auswahl","This letter names only tools and numbers your CV shows.":"Dieses Anschreiben nennt nur Werkzeuge und Zahlen, die dein Lebenslauf zeigt.","Not a match":"Passt nicht","Reading the ad":"Liest die Anzeige","Company watchlist":"Firmen Watchlist","Asking your job sources for new jobs":"Fragt deine Jobquellen nach neuen Jobs","Searching {n} sources":"Durchsucht {n} Quellen","{s}: {n} jobs found":"{s}: {n} Jobs gefunden","Reading {a} at {b}":"Liest {a} bei {b}","Checking your CV":"Vergleicht mit deinem Lebenslauf","Scoring the match":"Bewertet die Passung","{a} at {b}: {m}% match, shortlisted":"{a} bei {b}: {m}% Passung, in der Auswahl","{a} at {b}: {m}% match":"{a} bei {b}: {m}% Passung","Documents {a} of {b}":"Unterlagen {a} von {b}","Writing your CV and cover letter":"Schreibt Lebenslauf und Anschreiben","Writing your CV and cover letter for {b}":"Schreibt Lebenslauf und Anschreiben für {b}","Writing the cover letter":"Schreibt das Anschreiben","Writing the letter again":"Schreibt das Anschreiben neu","Not in your CV: {x}":"Steht nicht in deinem Lebenslauf: {x}","Backed by your CV:":"Durch deinen Lebenslauf belegt:","The truth guard stopped this draft":"Die Wahrheitsprüfung hat diesen Entwurf gestoppt","The draft named things your CV does not show ({x}), so it is not used.":"Der Entwurf nennt Dinge, die dein Lebenslauf nicht zeigt ({x}), deshalb wird er nicht verwendet.","Truth checked":"Wahrheit geprüft","Letter ready":"Anschreiben fertig","Template letter":"Vorlage","A safe template letter is used instead":"Stattdessen wird eine sichere Vorlage verwendet","CV and cover letter ready for {b}":"Lebenslauf und Anschreiben für {b} sind fertig","Reply from {b}":"Antwort von {b}","Moved to {s}":"Verschoben nach {s}","{a} new jobs, {b} shortlisted, {c} documents made":"{a} neue Jobs, {b} in der Auswahl, {c} Unterlagen erstellt","Applications":"Bewerbungen","My CV":"Mein Lebenslauf","Settings":"Einstellungen",
@@ -1844,19 +1962,6 @@ function readyCard(j){const m=Number(j.match)||0,id=esc(j._id);
 const MON=d=>d.toLocaleDateString(LOC,{month:"short"}),DAYN=d=>d.getDate();
 const eur=n=>new Intl.NumberFormat(LOC,{style:"currency",currency:"EUR",maximumFractionDigits:0}).format(n);
 const daysTo=s=>{const d=new Date(s+"T00:00:00");if(isNaN(d))return null;const n=new Date();n.setHours(0,0,0,0);return Math.round((d-n)/86400000)};
-/* Apply first: strong new matches with a reason not to wait. Deadline from the ad, else the posting age. */
-function applyReason(j){const left=j.deadline?daysTo(j.deadline):null,age=ageOf(j);
-  if(left!=null&&left>=0&&left<=14)return {k:"urgent",o:left,ic:ICO.clock,t:left===0?t("Closes today"):left===1?t("Closes tomorrow"):t("Closes in {n} days ({d})",{n:left,d:fmtDate(j.deadline)})};
-  if(age<=1)return {k:"fresh",o:100+age,ic:ICO.spark,t:t(age===0?"New today, early applicants get read first":"Posted yesterday, early applicants get read first")};
-  if(age>=21&&age<=45)return {k:"old",o:200-age,ic:ICO.hour,t:t("Online for {n} days, may be filled soon",{n:age})};
-  return null}
-function renderApplyFirst(){
-  const list=jobs.filter(j=>j.status==="new"&&!j.closed&&seen(j)&&Number(j.match)>=70).map(j=>({j,r:applyReason(j)})).filter(x=>x.r)
-    .sort((a,b)=>a.r.o-b.r.o||(b.j.match||0)-(a.j.match||0)).slice(0,3);
-  $("afSec").hidden=!list.length;
-  $("applyFirst").innerHTML=list.map(({j,r},i)=>`<div class="job"><div><b>${esc(j.title)}</b> <span class="m">· <strong>${esc(j.match)}</strong> ${t("match")}</span>
-    <span class="co">${metaLine(j)}</span><div class="why ${r.k}">${r.ic}<span>${esc(r.t)}</span></div></div>
-    <button class="btn${i?" sec":""}" data-make="${esc(j._id)}" ${canWrite?"":"disabled"}>${t("Get my CV ready")}</button></div>`).join("")}
 /* Pay card: is the pay fair, and (if switched on) is it enough for a Blue Card. Source and date folded away. */
 function payCard(j){const p=j.pay,h=j.payHint,bc=blueCard;if(!p&&!h)return "";
   const bcLine=bc&&visaHints;let o="";
@@ -1991,7 +2096,7 @@ function renderHome(){renderSwipe();
   $("seeAll").textContent=fresh.length?`See all ${fresh.length}`:"";
   $("fresh").innerHTML=top.length?top.map(j=>`<button type="button" class="rowlink" data-go="${esc(j._id)}" style="${tone(Number(j.match))}"><span class="sc">${esc(j.match)}</span><span class="tx"><b>${esc(j.title)}</b><span>${metaLine(j)}</span></span>${ARROW}</button>`).join("")
     :`<div class="empty" style="border:0">No new matches waiting. The next search adds them here.</div>`;
-  renderToday();renderApplyFirst();
+  renderToday();
 }
 function renderToday(){
   const items=[], live=j=>!j.closed;
@@ -2030,70 +2135,241 @@ function ring(size,sw,segs,center,d){const r=(size-sw)/2,C=2*Math.PI*r,cx=size/2
   const arcs=segs.filter(g=>g.v>0).map(g=>{const len=Math.max(0,Math.min(1,g.v))*C,o=off;off+=len;
     return `<circle class="rf" cx="${cx}" cy="${cx}" r="${r}" stroke-width="${sw}" stroke="${g.c}" stroke-linecap="${segs.length>1?"butt":"round"}" style="--c:${C.toFixed(1)};--d:${d||0};stroke-dasharray:${len.toFixed(1)} ${C.toFixed(1)};stroke-dashoffset:${(-o).toFixed(1)}"/>`}).join("");
   return `<div class="rg" style="width:${size}px;height:${size}px"><svg viewBox="0 0 ${size} ${size}" aria-hidden="true"><circle class="rb" cx="${cx}" cy="${cx}" r="${r}" stroke-width="${sw}"/>${arcs}</svg><div class="rc">${center}</div></div>`}
-function renderInsights(){
-  const sent=jobs.filter(j=>SENT.includes(j.status));
-  const sig=JSON.stringify([diagData,unlocksData,weekly,sent.map(j=>[j.id,j.status,j.source,j.cvStyle]),LANG]);
-  if(sig===insSig)return; // the dashboard refreshes often; rebuild and animate only when something changed
-  const box=document.querySelector(".ins");insSig=sig;
-  const d=diagData;
-  if(d){
-    const st=[["sent",d.sent,"var(--b1)"],["answered",d.answered,"var(--b2)"],["interviews",d.interviews,"var(--b3)"],["offers",d.offers,"var(--b4)"]];
-    const conv=st.map((x,k)=>k&&st[k-1][1]?x[1]/st[k-1][1]:null);
-    const worst=d.sent>=10?conv.reduce((w,r,k)=>r!==null&&(w<0||r<conv[w])?k:w,-1):-1;
-    const fun=st.map(([k,v,c],x)=>`<div class="fst" role="listitem">${ring(96,10,[{v:d.sent?v/d.sent:0,c:x===worst?"var(--hi)":c}],`<b data-n="${v}">${v}</b>`,x)}
-      <span class="lb">${esc(t(k))}</span>${x===worst?`<span class="fdrop">${esc(t("biggest drop"))}: ${Math.round(conv[x]*100)}%</span>`:""}</div>`).join("");
-    const fu=(d.followUps||[]).map(q=>{const draft=(LANG==="de"?FOLLOWUP.de:FOLLOWUP.en).replace("{title}",q.title);
-      return `<details class="fu"><summary>${esc(t("{c}: no news for {n} days after the interview",{c:q.company,n:q.days}))}</summary><p>${esc(draft)}</p><button type="button" class="btn sec" data-copy="${esc(draft)}">${esc(t("Copy"))}</button></details>`}).join("");
-    $("diag").innerHTML=`<div class="fring" role="list" aria-label="${esc(t("Application funnel"))}">${fun}</div>
-      <div class="call ${esc(d.stage)}" role="status"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${CALLICON[d.stage]||CALLICON.early}</svg><span>${esc(t(d.text))}</span></div>`
-      +(fu?`<p class="hint">${esc(t("A short follow up after two quiet weeks is normal in Germany."))}</p>`+fu:"");
-    $("diag").querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{try{navigator.clipboard.writeText(b.dataset.copy);b.textContent=t("Copied")}catch{}});
-    const n=d.englishAds||0,k=d.englishAskB2||0,pct=n?Math.round(k/n*100):0;
-    $("deRing").innerHTML=n?`<div class="dering">${ring(140,14,[{v:k/n,c:"var(--hi)"}],`<b><span data-n="${pct}">${pct}</span>%</b><small>${esc(t("of English ads"))}</small>`,2)}
-      <p>${esc(t("{k} of {n} English ads ask for German B2+",{k,n}))}</p></div>`:`<p class="muted">${esc(t("No English ads in the last 90 days yet."))}</p>`;
-  }
-  const u=unlocksData||{rows:[]};
-  if(!u.enough)$("gapsBox").innerHTML=`<p class="muted">${esc(t("Not enough jobs yet: {n} of {m} scored jobs in the last 90 days.",{n:u.jobs||0,m:u.need||10}))}</p>`;
-  else if(!u.rows.length)$("gapsBox").innerHTML=`<p class="muted">${esc(t("No single skill would lift a job over your match line yet."))}</p>`;
-  else{const max=Math.max(...u.rows.map(r=>r.jobs)),cur=u.rows.find(r=>r.skill===openSkill);
-    $("gapsBox").innerHTML=(u.jobs<u.steady?`<p class="hint">${esc(t("Based on {n} jobs. This will shift as more come in.",{n:u.jobs}))}</p>`:"")
-      +`<div class="lg"><span><i style="background:var(--b1)"></i>${esc(t("ads require it"))}</span><span><i style="background:var(--b4)"></i>${esc(t("nice to have"))}</span><span>${esc(t("Tap a skill to see its jobs"))}</span></div><div class="skg">`
-      +u.rows.map((r,x)=>`<button type="button" class="st" data-skill="${esc(r.skill)}" aria-pressed="${openSkill===r.skill}" aria-controls="skx" aria-label="${esc(r.skill+": "+plural(r.jobs,"{n} job","{n} jobs")+(r.must?", "+t("{m} require it",{m:r.must}):""))}">${ring(76,9,[{v:r.must/max,c:"var(--b1)"},{v:(r.jobs-r.must)/max,c:"var(--b4)"}],`<b data-n="${r.jobs}">${r.jobs}</b>`,x)}
-        <span class="nmk">${esc(r.skill)}</span></button>`).join("")
-      +`</div><div class="skx${cur?" open":""}" id="skx"><div>${cur?`<ul><li><b>${esc(cur.skill)}</b></li>${cur.examples.map(e=>`<li>${esc(e)}</li>`).join("")}</ul>`:""}</div></div>`;
-    $("gapsBox").querySelectorAll(".st").forEach(b=>b.onclick=()=>{const sk=b.dataset.skill,on=openSkill!==sk;openSkill=on?sk:"";
-      $("gapsBox").querySelectorAll(".st").forEach(x=>x.setAttribute("aria-pressed",String(x.dataset.skill===openSkill)));
-      const r=u.rows.find(z=>z.skill===openSkill),pane=$("skx");
-      if(r)pane.firstElementChild.innerHTML=`<ul><li><b>${esc(r.skill)}</b></li>${r.examples.map(e=>`<li>${esc(e)}</li>`).join("")}</ul>`;
-      pane.classList.toggle("open",!!r)});}
-  // reply rates: one view at a time, bars sorted high to low, a line for your overall rate,
-  // and rows with fewer than 3 applications greyed out because one reply swings them to 100%
-  const grp=(fn)=>{const m={};sent.forEach(j=>{const k=fn(j);if(!k)return;(m[k]??={n:0,r:0}).n++;if(REPLY.includes(j.status))m[k].r++});
-    return Object.entries(m).map(([k,x])=>({k,n:x.n,r:x.r,v:x.n?x.r/x.n:0})).sort((a,b)=>(b.n>=3)-(a.n>=3)||b.v-a.v||b.n-a.n)};
-  const views=[["Source",j=>SRC(j.source||"")],["Role type",j=>/full/i.test(j.jobType||"")?"Full time":/werk|student/i.test((j.jobType||"")+" "+(j.title||""))?"Working student":null],
-    ["Location",j=>/remote/i.test(j.location||"")?"Remote":j.location?"On site or hybrid":null],["CV layout",j=>({modern:"Modern",classic:"Classic",compact:"Compact",lebenslauf:"Lebenslauf"})[j.cvStyle]||null]]
-    .map(([h,fn])=>[h,grp(fn)]).filter(([,rs])=>rs.length);
-  if(!sent.length)$("chan").innerHTML=`<p class="muted">${esc(t("No applications sent yet."))}</p>`;
-  else{
-    const rep=sent.filter(j=>REPLY.includes(j.status)).length,avg=rep/sent.length;
-    if(!views.some(([h])=>h===chanTab))chanTab=views[0][0];
-    const best=views.flatMap(([,rs])=>rs).filter(r=>r.n>=3).sort((a,b)=>b.v-a.v)[0];
-    const rows=(views.find(([h])=>h===chanTab)||views[0])[1];
-    $("chan").innerHTML=`<div class="rsum"><div><b><span data-n="${Math.round(avg*100)}">${Math.round(avg*100)}</span>%</b><span>${esc(t("of your {n} applications got a reply",{n:sent.length}))}</span></div>`
-      +(best?`<div><b class="rbest">${esc(t(best.k))}</b><span>${esc(t("replies most: {p}% ({r} of {n})",{p:Math.round(best.v*100),r:best.r,n:best.n}))}</span></div>`:"")+`</div>`
-      +`<div class="rtabs" role="tablist" aria-label="${esc(t("Group replies by"))}">${views.map(([h])=>`<button type="button" role="tab" aria-selected="${h===chanTab}" data-tab="${esc(h)}">${esc(t(h))}</button>`).join("")}</div>`
-      +`<div class="rlist" role="tabpanel" style="--avg:${(avg*100).toFixed(1)}%">`+rows.map((r,x)=>`<div class="rrow${r.n<3?" few":""}"${r.n<3?` title="${esc(t("Too few applications to tell"))}"`:""}><span class="rk">${esc(t(r.k))}</span><span class="rtr"><i style="--d:${x};width:${Math.max(r.v*100,1)}%"></i><u aria-hidden="true"></u></span><b>${Math.round(r.v*100)}%</b><em>${esc(t("{r} of {n}",{r:r.r,n:r.n}))}</em></div>`).join("")+`</div>`
-      +`<div class="rlg"><span><u></u>${esc(t("your average"))}</span>${rows.some(r=>r.n<3)?`<span><i></i>${esc(t("fewer than 3 applications, too few to tell"))}</span>`:""}</div>`;
-    $("chan").querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{chanTab=b.dataset.tab;insSig="";insQuiet=true;renderInsights();$("chan").querySelector(`[data-tab="${CSS.escape(chanTab)}"]`)?.focus()});
-  }
-  const w=[...weekly].sort((a,b)=>String(b.weekOf).localeCompare(String(a.weekOf)))[0];
-  if(w)$("weekly").innerHTML=`<p class="hint">${esc(t("Week of"))} ${esc(fmtDate(w.weekOf))}</p><div class="nums"><div><b data-n="${+(w.applied??0)}">${esc(w.applied??0)}</b><span>${esc(t("applied"))}</span></div><div><b data-n="${+(w.replies??0)}">${esc(w.replies??0)}</b><span>${esc(t("replies"))}</span></div><div><b data-n="${+(w.interviews??0)}">${esc(w.interviews??0)}</b><span>${esc(t("interviews"))}</span></div></div>${w.topGap?`<p>${esc(t("Top gap:"))} <b>${esc(w.topGap)}</b></p>`:""}${w.summary?`<p>${esc(w.summary)}</p>`:""}`;
-  if(insQuiet){insQuiet=false;box?.classList.remove("anim");return} // switching a tab should not replay the whole section
-  if(box&&!reduce){box.classList.remove("anim");
-    // play when the section scrolls into view, not while it is off screen
-    insObs?.disconnect();insObs=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){insObs.disconnect();void box.offsetWidth;box.classList.add("anim");countUp(box)}},{threshold:.15});insObs.observe(box)}
+/* ---------- Small statistics for the job hunt page. Plain functions, no library; checked against scipy. ---------- */
+// ln Gamma (Lanczos), regularized incomplete beta (continued fraction), Beta quantile by bisection
+const lnG=x=>{const c=[76.18009172947146,-86.50532032941677,24.01409824083091,-1.231739572450155,.1208650973866179e-2,-.5395239384953e-5];
+  let y=x,tmp=x+5.5;tmp-=(x+.5)*Math.log(tmp);let s=1.000000000190015;for(const k of c)s+=k/++y;return -tmp+Math.log(2.5066282746310005*s/x)};
+function betacf(a,b,x){let qab=a+b,qap=a+1,qam=a-1,c=1,d=1-qab*x/qap;if(Math.abs(d)<1e-30)d=1e-30;d=1/d;let h=d;
+  for(let m=1;m<=200;m++){const m2=2*m;let aa=m*(b-m)*x/((qam+m2)*(a+m2));d=1+aa*d;if(Math.abs(d)<1e-30)d=1e-30;c=1+aa/c;if(Math.abs(c)<1e-30)c=1e-30;d=1/d;h*=d*c;
+    aa=-(a+m)*(qab+m)*x/((a+m2)*(qap+m2));d=1+aa*d;if(Math.abs(d)<1e-30)d=1e-30;c=1+aa/c;if(Math.abs(c)<1e-30)c=1e-30;d=1/d;const del=d*c;h*=del;if(Math.abs(del-1)<3e-12)break}return h}
+function ibeta(x,a,b){if(x<=0)return 0;if(x>=1)return 1;const bt=Math.exp(lnG(a+b)-lnG(a)-lnG(b)+a*Math.log(x)+b*Math.log(1-x));
+  return x<(a+1)/(a+b+2)?bt*betacf(a,b,x)/a:1-bt*betacf(b,a,1-x)/b}
+function betaQ(a,b,q){let lo=0,hi=1;for(let i=0;i<60;i++){const m=(lo+hi)/2;ibeta(m,a,b)<q?lo=m:hi=m}return (lo+hi)/2}
+// Reply rate of a group, pulled toward the overall rate p0 with the weight of k applications (empirical Bayes). 80% range.
+function shrunk(r,a,p0,k=10){const A=r+k*p0+.5,B=a-r+k*(1-p0)+.5;return {est:A/(A+B),lo:betaQ(A,B,.1),hi:betaQ(A,B,.9)}}
+// Mann-Kendall trend test on a short series; normal approximation, two sided p
+const ncdf=z=>{const t=1/(1+.2316419*Math.abs(z)),d=.3989423*Math.exp(-z*z/2),p=d*t*(.3193815+t*(-.3565638+t*(1.781478+t*(-1.821256+t*1.330274))));return z>0?1-p:p};
+function mannKendall(y){const n=y.length;let S=0;for(let i=0;i<n-1;i++)for(let j=i+1;j<n;j++)S+=Math.sign(y[j]-y[i]);
+  const ties={};y.forEach(v=>ties[v]=(ties[v]||0)+1);let v=n*(n-1)*(2*n+5);for(const t of Object.values(ties))v-=t*(t-1)*(2*t+5);v/=18;
+  const z=v>0?(S>0?(S-1)/Math.sqrt(v):S<0?(S+1)/Math.sqrt(v):0):0;return {S,z,p:2*(1-ncdf(Math.abs(z)))}}
+// Benjamini-Hochberg adjusted p values, in the input order
+function bh(ps){const n=ps.length,o=ps.map((p,i)=>[p,i]).sort((a,b)=>a[0]-b[0]),q=Array(n);let m=1;
+  for(let k=n-1;k>=0;k--){m=Math.min(m,o[k][0]*n/(k+1));q[o[k][1]]=m}return q}
+// Seeded random numbers, so the forecast does not jump on every refresh
+function rng(seed){let s=seed>>>0||1;return ()=>((s=Math.imul(s^s>>>15,1|s),s^=s+Math.imul(s^s>>>7,61|s),((s^s>>>14)>>>0)/4294967296))}
+const gammaR=(k,r)=>{if(k<1)return gammaR(k+1,r)*Math.pow(r(),1/k);const d=k-1/3,c=1/Math.sqrt(9*d);
+  for(;;){let x,v;do{const u1=r(),u2=r();x=Math.sqrt(-2*Math.log(u1||1e-12))*Math.cos(2*Math.PI*u2);v=1+c*x}while(v<=0);v=v*v*v;const u=r();
+    if(u<1-.0331*x*x*x*x||Math.log(u)<.5*x*x+d*(1-v+Math.log(v)))return d*v}};
+const betaR=(a,b,r)=>{const x=gammaR(a,r);return x/(x+gammaR(b,r))};
+const poisR=(l,r)=>{let k=0,p=Math.exp(-l),s=p,u=r();while(u>s&&k<200){k++;p*=l/k;s+=p}return k};
+// Weeks until a first offer, simulated. Each run draws its own pace and funnel rates, so the spread shows what is not known yet.
+function offerForecast({apps8,sent,interviews,ivDone,offers,lagWeeks,pace},runs=4000){
+  const r=rng(sent*7919+interviews*31+offers),wk=[];let none=0;
+  for(let i=0;i<runs;i++){const lam=pace??gammaR(1+apps8,r)/8,pi=betaR(1+interviews,1+sent-interviews,r),po=betaR(1+offers,3+ivDone-offers,r),lam2=lam*pi*po;
+    let w=-1;for(let k=0;k<52;k++)if(poisR(lam2,r)>0){w=k;break}
+    if(w<0)none++;else wk.push(w+lagWeeks[Math.floor(r()*lagWeeks.length)])}
+  wk.sort((a,b)=>a-b);const q=p=>{const i=Math.floor(p*runs);return i<wk.length?wk[i]:null}; // null: no offer within a year in that share of runs
+  const hist=Array(27).fill(0);wk.forEach(w=>hist[Math.min(26,Math.round(w))]++);
+  return {p10:q(.1),p50:q(.5),p90:q(.9),late:none/runs,hist}}
+// Logistic regression with an L2 penalty, plain gradient descent. Rows: [{x:{feature:1,...}, y:0|1}]
+function logit(rows,l2=1,iters=400,lr=.3){const w={},b0={v:0};const f=x=>{let s=b0.v;for(const k in x)s+=(w[k]||0)*x[k];return 1/(1+Math.exp(-s))};
+  for(let it=0;it<iters;it++){const g={};let gb=0;for(const r of rows){const e=f(r.x)-r.y;gb+=e;for(const k in r.x)g[k]=(g[k]||0)+e*r.x[k]}
+    b0.v-=lr*gb/rows.length;for(const k in g)w[k]=(w[k]||0)-lr*(g[k]/rows.length+l2*(w[k]||0)/rows.length)}
+  return {w,b:b0.v,predict:f}}
+/* ---------- The four models on the job hunt page (designs approved 5 Dec 2026) ---------- */
+let hModeUser=null,hPace=null,hFit=null,hFitSig="";
+const fitFeat=j=>{const x={["type:"+typeOf(j)]:1,["city:"+hCity(j)]:1,["src:"+hSrc(j.source||"")]:1,m:(Number(j.match)||0)/100};
+  (j.skills||[]).forEach(s=>x["skill:"+s]=1);(j.gapTags||[]).forEach(g=>{if(g!=="German")x["gap:"+g]=1});
+  if(lvIdx(j.germanLevel)>lvIdx(myGerman))x["de:above"]=1;return x};
+const featLabel=k=>k==="de:above"?t("more German than you have"):k.startsWith("gap:")?t("needs {s}",{s:k.slice(4)}):t(k.split(":").slice(1).join(":"));
+function fitModel(){const rated=jobs.filter(j=>j.rating===1||j.rating===-1),likes=rated.filter(j=>j.rating===1).length,passes=rated.length-likes;
+  const sig=rated.map(j=>j._id+j.rating).join();if(sig!==hFitSig){hFitSig=sig;hFit=null;
+    if(likes>=8&&passes>=8)hFit=logit(rated.map(j=>({x:fitFeat(j),y:j.rating===1?1:0})))}
+  return {m:hFit,likes,passes,rated}}
+function fitWhy(j,F){const x=fitFeat(j);let best=null;
+  for(const k in x){if(k==="m")continue;const c=(F.m.w[k]||0)*x[k];if(!best||Math.abs(c)>Math.abs(best[1]))best=[k,c]}
+  if(!best||Math.abs(best[1])<.05)return "";
+  const same=F.rated.filter(r=>fitFeat(r)[best[0]]&&r.rating===(best[1]>0?1:-1)).length;
+  return best[1]>0?t("Like {n} you kept: {f}",{n:same,f:featLabel(best[0])}):t("You passed {n} like this: {f}",{n:same,f:featLabel(best[0])})}
+function renderModels(W,s,sR,from){
+  // 1. When could an offer come
+  const sentAll=jobs.filter(j=>SENT.includes(j.status)),iv=sentAll.filter(isInt),off=sentAll.filter(j=>j.status==="offer"||j.reached==="offer").length;
+  const ivDone=iv.filter(j=>j.status==="rejected"||j.status==="offer").length,apps8=s.applied.slice(16).reduce((a,b)=>a+b,0),own=Math.max(1,Math.round(apps8/8));
+  const lags=iv.map(j=>{const a=Date.parse(sentOn(j)),b=Date.parse(j.interviewAt||j.statusUpdatedAt);return a&&b&&b>a?(b-a)/DAY/7+2:null}).filter(x=>x!=null);
+  const inp={apps8,sent:sentAll.length,interviews:iv.length,ivDone,offers:off,lagWeeks:lags.length?lags:[4]};
+  if(sentAll.length<10){$("hFc").innerHTML=`<p class="muted">${esc(t("The forecast needs 10 sent applications. You have {n}.",{n:sentAll.length}))}</p>`}
+  else{const base=offerForecast({...inp,pace:null}),f=hPace!=null&&hPace!==own?offerForecast({...inp,pace:hPace}):base,wk=v=>v==null?"52+":String(Math.round(v));
+    const gain=f!==base&&f.p50!=null&&base.p50!=null?Math.round(base.p50-f.p50):0,mx=Math.max(1,...f.hist);
+    $("hFc").innerHTML=`<div class="hfcl" aria-live="polite"><small>${esc(t("Most likely"))}</small><p><b>${wk(f.p50)}</b><span>${esc(t("weeks"))}</span></p>
+      <small>${esc(t("likely {a} to {b} weeks",{a:wk(f.p10),b:wk(f.p90)}))}</small>
+      <label><span><span>${esc(t("Applications a week"))}</span><b>${hPace??own}</b></span><input type="range" min="1" max="15" step="1" value="${hPace??own}" id="hPace" aria-label="${esc(t("Applications a week"))}"></label>
+      <small>${esc(t("your pace now: {n}",{n:own}))}</small>${gain?`<em class="${gain>0?"":"down"}">${esc(gain>0?t("{n} weeks sooner than at your pace",{n:gain}):t("{n} weeks later than at your pace",{n:-gain}))}</em>`:""}</div>
+      <div><div class="hhist" role="img" aria-label="${esc(t("Weeks until a first offer: most likely {m}, likely {a} to {b}",{m:wk(f.p50),a:wk(f.p10),b:wk(f.p90)}))}">${f.hist.map((v,w)=>`<i class="${f.p10!=null&&w>=f.p10&&(f.p90==null||w<=f.p90)?(w===Math.round(f.p50)?"m":"in"):""}" style="height:${100*v/mx}%"></i>`).join("")}</div>
+      <div class="hhx"><span>${esc(t("now"))}</span><span>${esc(t("{n} wk",{n:6}))}</span><span>${esc(t("{n} wk",{n:12}))}</span><span>${esc(t("{n} wk",{n:18}))}</span><span>${esc(t("{n} wk",{n:26}))}+</span></div></div>`;
+    $("hFcEst").title=t("{r} simulated job hunts from your pace and your funnel ({s} sent, {i} interviews, {o} offers). Until 3 interviews have an answer, an offer rate of about 25% per interview is assumed.",{r:"4,000",s:sentAll.length,i:iv.length,o:off})}
+  // 2. Skills in demand: share of matches per week, 12 weeks, Mann-Kendall with Benjamini-Hochberg
+  const W12=W.slice(12),ix=Object.fromEntries(W12.map((k,i)=>[k,i])),tot=Array(12).fill(0),cnt={};
+  jobs.forEach(j=>{const i=ix[wkOf(j.foundAt)];if(i==null||Number(j.match)<matchLine)return;tot[i]++;
+    new Set([...(j.skills||[]),...(j.gapTags||[]).filter(g=>g!=="German")]).forEach(k=>{(cnt[k]??=Array(12).fill(0))[i]++})});
+  const cand=Object.entries(cnt).map(([k,c])=>[k,c,c.reduce((a,b)=>a+b,0)]).sort((a,b)=>b[2]-a[2]).slice(0,12);
+  if(tot.filter(Boolean).length<6||!cand.length){$("hRise").innerHTML=`<p class="muted">${esc(t("Skills in demand needs 6 weeks with matches."))}</p>`;$("hRiseRes").hidden=true}
+  else{const sh=cand.map(([k,c])=>c.map((v,i)=>tot[i]?100*v/tot[i]:0)),mk=sh.map(mannKendall),q=bh(mk.map(m=>m.p));
+    const rows=cand.map(([k,,n],i)=>{const y=sh[i],a=(y[0]+y[1]+y[2]+y[3])/4,b=(y[8]+y[9]+y[10]+y[11])/4,tag=q[i]<.1&&mk[i].S>0?"rise":q[i]<.1&&mk[i].S<0?"fall":n<20?"early":"steady";
+      return {k,y,tag,z:mk[i].z,n,d:a?Math.round(100*(b-a)/a):null}}).sort((a,b)=>({rise:0,fall:1,steady:2,early:3})[a.tag]-({rise:0,fall:1,steady:2,early:3})[b.tag]||Math.abs(b.z)-Math.abs(a.z)).slice(0,5);
+    const TAG={rise:"Clear rise",fall:"Clear fall",steady:"Steady",early:"Too early"},up=rows.filter(r=>r.tag==="rise");
+    $("hRiseRes").hidden=false;$("hRiseRes").innerHTML=up.length?`${esc(t("Rising now"))} <b class="up">${esc(up.map(r=>r.k+(r.d!=null?" ▲ "+r.d+"%":"")).join(" · "))}</b>`:esc(t("No skill is clearly rising yet"));
+    $("hRise").innerHTML=rows.map(r=>{const m=Math.max(...r.y,1);return `<div class="hrs ${r.tag}" title="${esc(t("{s}: in {a}% of matches this week, {b}% 12 weeks ago",{s:r.k,a:Math.round(r.y[11]),b:Math.round(r.y[0])}))}">
+      <span>${esc(r.k)}</span><span class="hsp" role="img" aria-label="${esc(r.k+": "+t(TAG[r.tag]))}">${r.y.map(v=>`<i style="height:${100*v/m}%"></i>`).join("")}</span>
+      <span class="hrd"><b>${r.d==null?"—":(r.d>0?"▲ ":r.d<0?"▼ ":"")+Math.abs(r.d)+"%"}</b><small>${esc(t(TAG[r.tag]))}</small></span></div>`}).join("")}
+  // 4. Reply rates with their likely range, pulled toward your average (empirical Bayes)
+  const rA=sR.length,rR=sR.filter(j=>REPLY.includes(j.status)).length,p0=rA?rR/rA:0;
+  return {p0,overall:rA>=5?shrunk(rR,rA,p0,0):null}}
+/* ---------- Your job hunt: apply, analyse, grow (dashboard-design skill: wordless, honest, one baseline per number) ---------- */
+let matchLine=70,myGerman="A2",hN=8,hM="matches",hCmp=true,hWk=null,hTab="Source",hSort="match",hGrow=null;
+const DAY=864e5,wkOf=s=>{const d=new Date(String(s||"").slice(0,10)+"T00:00:00");if(isNaN(d))return "";d.setDate(d.getDate()-(d.getDay()+6)%7);return d.toLocaleDateString("en-CA")};
+const wkLabel=k=>{const d=new Date(k+"T00:00:00");return d.toLocaleDateString(LOC,{day:"numeric",month:"short"})};
+const GLV=["A1","A2","B1","B2","C1","C2"],lvIdx=l=>GLV.indexOf(String(l||"").toUpperCase());
+const sentOn=j=>j.appliedAt||((j.reached||REPLY.includes(j.status))?j.statusUpdatedAt:"");
+const isInt=j=>["interview","offer"].includes(j.status)||j.reached==="interview"||j.reached==="offer";
+const pctOf=(a,b)=>b<5?"—":Math.round(100*a/b)+"%";
+const hSrc=s=>/company site|watchlist/i.test(s)?"Company sites":/bundesagentur|arbeitsagentur/i.test(s)?"Arbeitsagentur":SRC(s);
+const hCity=j=>j.remote||/remote/i.test(j.location||"")?"Remote":String(j.location||"").split(/[,(]/)[0].trim()||"Other";
+const typeOf=j=>/werk|student/i.test((j.jobType||"")+" "+(j.title||""))?"Working student":/intern|prakt/i.test((j.jobType||"")+" "+(j.title||""))?"Internship":/part/i.test(j.jobType||"")?"Part time":"Full time";
+function hWeeks(){const out=[],d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-(d.getDay()+6)%7);
+  for(let i=23;i>=0;i--){const x=new Date(d.getTime()-i*7*DAY);out.push(x.toLocaleDateString("en-CA"))}return out}
+function hSeries(){const W=hWeeks(),ix=Object.fromEntries(W.map((k,i)=>[k,i])),z=()=>W.map(()=>0);
+  const s={matches:z(),applied:z(),replies:z(),interviews:z(),sum:z(),cnt:z()};
+  for(const j of jobs){const m=Number(j.match)||0,f=ix[wkOf(j.foundAt)];
+    if(f!=null&&m>0){s.sum[f]+=m;s.cnt[f]++;if(m>=matchLine)s.matches[f]++}
+    // replies and interviews count against the week the application was sent, so the tiles agree with the funnel
+    const a=ix[wkOf(sentOn(j))];if(a!=null){s.applied[a]++;if(REPLY.includes(j.status))s.replies[a]++;if(isInt(j))s.interviews[a]++}}
+  return {W,s}}
+const HM={matches:"New matches",applied:"Applied",rate:"Reply rate",avg:"Average match",interviews:"Interviews"};
+function renderHunt(){if(!$("hunt"))return;
+  const {W,s}=hSeries(),n=hN,cut=(k,p)=>s[k].slice(24-n*(p?2:1),24-(p?n:0)),sum=a=>a.reduce((x,y)=>x+y,0);
+  const val=(k,p)=>k==="rate"?(sum(cut("applied",p))?100*sum(cut("replies",p))/sum(cut("applied",p)):null)
+    :k==="avg"?(sum(cut("cnt",p))?sum(cut("sum",p))/sum(cut("cnt",p)):null):sum(cut(k,p));
+  const show=(k,v)=>v==null?"—":k==="rate"?Math.round(v)+"%":k==="avg"?String(Math.round(v)):Number(v).toLocaleString(LOC);
+  const delta=k=>{const a=val(k,0),b=val(k,1);
+    if(k==="rate"){if(sum(cut("applied",1))<5||a==null)return["",""];const d=Math.round(a-b);return[(d>=0?"▲ ":"▼ ")+Math.abs(d)+" "+t("pts"),d>=0?"up":"down"]}
+    if(k==="avg"){if(a==null||b==null)return["",""];const d=Math.round(a-b);return[d?(d>0?"▲ ":"▼ ")+Math.abs(d):"±0",d>0?"up":d<0?"down":"flat"]}
+    if(b<5)return[t("was {n}",{n:b}),"was"];const d=Math.round(100*(a-b)/b);
+    return[d?(d>0?"▲ ":"▼ ")+Math.abs(d)+"%":"±0%","flat"]}; // counts include this unfinished week, so they stay grey (dashboard skill: partial period is neutral)
+  $("hRange").innerHTML=[4,8,12].map(r=>`<button type="button" aria-pressed="${r===n}" data-hn="${r}">${esc(t("{n} weeks",{n:r}))}</button>`).join("");
+  $("hCmp").setAttribute("aria-pressed",String(hCmp));
+  $("hKpis").innerHTML=Object.keys(HM).map(k=>{const [d,c]=delta(k),tip=k==="rate"?t("{r} replies out of {a} applications",{r:sum(cut("replies",0)),a:sum(cut("applied",0))}):k==="interviews"?t("Interviews from applications sent in this range")
+      :k==="matches"?t("Jobs at or over your match line of {m}. This week is not finished.",{m:matchLine}):k==="avg"?t("Average score of every job found"):"";
+    return `<button type="button" class="hk" aria-pressed="${k===hM}" data-hm="${k}"${tip?` title="${esc(tip)}"`:""}><span><small>${esc(t(HM[k]))}</small><b>${esc(show(k,val(k,0)))}</b><em class="${c}">${esc(d)}${d&&c!=="was"?" <i>"+esc(t("vs before"))+"</i>":""}</em></span></button>`}).join("");
+  const ser=p=>cut(hM==="rate"?"applied":hM==="avg"?"cnt":hM,p).map((_,i)=>{const o=24-n*(p?2:1)+i;
+    return hM==="rate"?(s.applied[o]?100*s.replies[o]/s.applied[o]:0):hM==="avg"?(s.cnt[o]?s.sum[o]/s.cnt[o]:0):s[hM][o]});
+  const cur=ser(0),prv=ser(1),mx=Math.max(1,...cur,...(hCmp?prv:[])),step=[1,2,5,10,20,25,50,100,200,500].find(x=>x*4>=mx)||1000,top=step*4,wk=W.slice(24-n);
+  if(hWk!=null&&hWk>=n)hWk=null;
+  $("hHead").innerHTML=`<small>${esc(hWk==null?t(HM[hM])+", "+t("{n} weeks",{n}):t("Week of {d}",{d:wkLabel(wk[hWk])})+(hWk===n-1?" "+t("so far"):""))}</small><b>${esc(hWk==null?show(hM,val(hM,0)):show(hM,cur[hWk]))}</b>
+    <span class="hlg"><span><i class="a"></i>${esc(t("This period"))}</span>${hCmp?`<span><i class="p"></i>${esc(t("Period before"))}</span>`:""}</span>`;
+  $("hY").innerHTML=[4,3,2,1,0].map(i=>`<span>${step*i}${hM==="rate"?"%":""}</span>`).join("");
+  $("hPlot").innerHTML=cur.map((v,i)=>{const last=i===n-1,on=hWk===i;
+    return `<button type="button" aria-pressed="${on}" data-hw="${i}" aria-label="${esc(t("Week of {d}",{d:wkLabel(wk[i])})+": "+show(hM,v)+(last?", "+t("not finished"):""))}">${hCmp?`<i class="g" style="height:${100*prv[i]/top}%"></i>`:""}<i class="b${last?" now":""}${hWk!=null&&!on?" dim":""}" style="height:${v?Math.max(2,100*v/top):0}%"></i></button>`}).join("");
+  $("hX").innerHTML=wk.map((k,i)=>`<span class="${i%2?"odd":""}">${n>8&&i%2?"":esc(wkLabel(k))}</span>`).join("");
+  const from=W[24-n],inR=d=>{const k=wkOf(d);return k&&k>=from};
+  // Apply next
+  const F=fitModel(),hMode=hModeUser==="you"&&F.m||hModeUser==null&&F.m?"you":"match"; // For you once it can, unless you picked By match
+  const next=jobs.filter(j=>j.status==="new"&&!j.closed&&seen(j)&&Number(j.match)>=matchLine).map(j=>({j,p:hMode==="you"?F.m.predict(fitFeat(j)):0}))
+    .sort((a,b)=>b.p-a.p||(b.j.match||0)-(a.j.match||0)).map(x=>(x.j._p=x.p,x.j));
+  $("hnCnt").textContent=next.length?t("{n} waiting",{n:next.length}):"";
+  $("hMode").innerHTML=[["match","By match"],["you","For you"]].map(([k,l])=>`<button type="button" aria-pressed="${k===hMode}" data-hmode="${k}" ${k==="you"&&!F.m?`disabled title="${esc(t("Needs 8 likes and 8 passes in Review new jobs. You have {l} and {p}.",{l:F.likes,p:F.passes}))}"`:""}>${esc(t(l))}</button>`).join("");
+  $("hNextRes").hidden=!next.length;
+  if(next.length)$("hNextRes").innerHTML=hMode==="you"?`${esc(t("Top pick for you"))} <b>${esc(next[0].company||next[0].title)} · ${Math.round(100*next[0]._p)}%</b>`:`${esc(t("Best fit for your CV"))} <b>${esc(next[0].company||next[0].title)} · ${esc(next[0].match)}</b>`;
+  $("hNextBasis").textContent=hMode==="you"?t("Learned from {n} swipes: {l} kept, {p} passed",{n:F.likes+F.passes,l:F.likes,p:F.passes}):t("Sorted by how well your CV fits");
+  $("hNext").innerHTML=next.length?next.slice(0,6).map((j,i)=>{const m=Number(j.match),age=ageOf(j),gaps=(j.gapTags||[]).map(g=>g==="German"&&j.germanLevel?"German "+j.germanLevel:g).slice(0,2),why=hMode==="you"?fitWhy(j,F):"";
+    return `<div class="hx1${i?"":" top"}"><span class="hring${m>=85?" hi":""}" style="--p:${m}" title="${esc(t("Match score"))}">${m}</span>
+      <span class="hb"><span class="ht"><button type="button" class="linkbtn" data-go="${esc(j._id)}">${esc(j.title)}</button><span class="hage${age>=5&&age<9999?" late":""}">${age>=9999?"":age===0?esc(t("today")):esc(t("{n} d",{n:age}))}</span></span>
+      <span class="hs">${esc([j.company,j.location].filter(Boolean).join(" · "))}</span>
+      <span class="hc">${(j.skills||[]).slice(0,3).map(x=>`<i>${esc(x)}</i>`).join("")}${gaps.map(x=>`<i class="gap">${esc(x)}</i>`).join("")}</span>
+      ${why?`<span class="hwhy">${ICO.up||""}${esc(why)}</span>`:""}</span>
+      ${hMode==="you"?`<b class="hfit" title="${esc(t("How likely you keep it, from your swipes"))}">${Math.round(100*j._p)}%</b>`:""}
+      <span class="ha"><button class="btn" data-make="${esc(j._id)}" ${canWrite?"":"disabled"}>${esc(t("Get my CV ready"))}</button></span></div>`}).join("")
+    :`<p class="muted hempty">${esc(t("No new match over your line right now. The next search adds them here."))}</p>`;
+  // Why your CV misses jobs: the gaps of jobs that scored under the line in the range
+  const under=jobs.filter(j=>inR(j.foundAt)&&Number(j.match)>0&&Number(j.match)<matchLine),cnt={};
+  under.forEach(j=>new Set((j.gapTags||[]).map(g=>g==="German"?(lvIdx(j.germanLevel)>lvIdx(myGerman)?"German "+j.germanLevel+"+":""):g)).forEach(g=>{if(g)cnt[g]=(cnt[g]||0)+1}));
+  const why=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,5),wmax=why[0]?.[1]||1;
+  $("hwN").textContent=under.length?t("{n} jobs under your line",{n:under.length.toLocaleString(LOC)}):"";
+  $("hWhy").innerHTML=under.length<10?`<p class="muted">${esc(t("Too few jobs under your line in this range to tell."))}</p>`
+    :why.map(([g,c])=>`<div class="hw" title="${esc(t("{c} of {n} jobs",{c,n:under.length}))}"><span>${esc(g)}</span><b>${Math.round(100*c/under.length)}%</b><span class="hbar"><i style="width:${100*c/wmax}%"></i></span></div>`).join("");
+  // Grow: what learning a skill would add, from unlocks() (last 90 days)
+  const u=unlocksData||{rows:[]},rows=(u.rows||[]).slice(0,5);if(hGrow==null&&rows.length)hGrow=new Set([rows[0].skill]);const HG=hGrow||new Set();
+  if(!u.enough||!rows.length)$("hGrow").innerHTML=`<p class="muted">${esc(u.enough?t("No single skill would lift a job over your line yet."):t("Not enough jobs yet: {n} of {m} scored jobs in the last 90 days.",{n:u.jobs||0,m:u.need||10}))}</p>`;
+  else{const per=r=>r.jobs*7/90,pick=rows.filter(r=>HG.has(r.skill)),nowWk=Math.round(sum(cut("matches",0))/n),
+      add=pick.reduce((a,r)=>a+per(r),0)*(pick.length>1?.85:1),proj=Math.round(sum(cut("matches",0))/n+add),gmx=Math.max(...rows.map(per)),pm=Math.max(proj,nowWk,1);
+    $("hGrow").innerHTML=`<div class="hgl" role="group" aria-label="${esc(t("Skills to learn"))}">${rows.map(r=>`<label><input type="checkbox" data-hg="${esc(r.skill)}" ${HG.has(r.skill)?"checked":""}><span>${esc(r.skill)}</span><span class="hbar"><i class="${HG.has(r.skill)?"":"off"}" style="width:${100*per(r)/gmx}%"></i></span><b>+${(Math.round(per(r)*10)/10).toLocaleString(LOC)}</b></label>`).join("")}<small>${esc(t("Jobs a week each would lift over your line"))}</small></div>
+      <div class="hproj" aria-live="polite"><small>${esc(t("Matches a week"))}</small><p><b>${proj}</b><span>${esc(t("now {n}",{n:nowWk}))}</span>${proj>nowWk&&nowWk?`<em>+${Math.round(100*(proj-nowWk)/nowWk)}%</em>`:""}</p>
+      <span class="hbar big"><i class="now" style="width:${100*nowWk/pm}%"></i></span><span class="hbar big"><i style="width:${100*proj/pm}%"></i></span>
+      <small title="${esc(t("From the gaps in jobs of the last 90 days. Overlap between skills is taken out."))}">${esc(t("Estimate"))}</small></div>`}
+  // Applications ranked
+  const sent=jobs.filter(j=>SENT.includes(j.status)),stg={offer:4,interview:3,applied:2,rejected:1},days=j=>Math.max(0,Math.round((Date.now()-Date.parse(j.status==="applied"?sentOn(j):j.statusUpdatedAt))/DAY))||0;
+  const rk=[...sent].sort((a,b)=>hSort==="stage"?stg[b.status]-stg[a.status]||(b.match||0)-(a.match||0):hSort==="wait"?((a.status==="applied"?0:1)-(b.status==="applied"?0:1))||days(b)-days(a):(b.match||0)-(a.match||0)).slice(0,10);
+  $("hSort").innerHTML=[["match","Match"],["stage","Stage"],["wait","Waiting"]].map(([k,l])=>`<button type="button" aria-pressed="${k===hSort}" data-hs="${k}">${esc(t(l))}</button>`).join("");
+  $("haCnt").textContent=sent.length?t("top {k} of {n}",{k:rk.length,n:sent.length}):"";
+  $("hApps").innerHTML=sent.length?rk.map((j,i)=>{const d=days(j),late=j.status==="applied"&&d>=7,quiet=j.status==="interview"&&d>=14;
+    const draft=quiet?(LANG==="de"?FOLLOWUP.de:FOLLOWUP.en).replace("{title}",j.title):"";
+    return `<li><span class="hn">${i+1}</span><span class="hav" aria-hidden="true">${esc((j.company||"?")[0].toUpperCase())}</span>
+      <span class="hb"><button type="button" class="linkbtn" data-go="${esc(j._id)}">${esc(j.company||j.title)}</button><span class="hs">${esc(j.title)}</span></span>
+      <span class="hst ${j.status}"><i aria-hidden="true"></i>${esc(LABEL[j.status]||j.status)}<span class="hage${late||quiet?" late":""}">${esc(t("{n} d",{n:d}))}</span>${quiet?`<button type="button" class="mini" data-copy="${esc(draft)}">${esc(t("Copy follow-up"))}</button>`:""}</span>
+      <b class="hm" title="${esc(t("Match score"))}">${esc(j.match??"—")}</b></li>`}).join("")
+    :`<p class="muted hempty">${esc(t("No applications sent yet."))}</p>`;
+  // Funnel for applications sent in the range
+  const sR=sent.filter(j=>inR(sentOn(j))),fun=[["Applied",sR.length],["Replied",sR.filter(j=>REPLY.includes(j.status)).length],["Interview",sR.filter(isInt).length],["Offer",sR.filter(j=>j.status==="offer"||j.reached==="offer").length]];
+  $("hFun").innerHTML=fun.map(([l,v],i)=>`<li><span>${esc(t(l))}</span><span class="hbar tall"><i style="width:${fun[0][1]?Math.max(v?2:0,100*v/fun[0][1]):0}%"></i></span><span><b>${v}</b> <small>${i?esc(pctOf(v,fun[i-1][1])):""}</small></span></li>`).join("");
+  $("hFun").setAttribute("aria-label",fun.map(([l,v])=>t(l)+" "+v).join(", "));
+  // German asked for, in matches of the range
+  const mR=jobs.filter(j=>inR(j.foundAt)&&Number(j.match)>=matchLine),grp=[["None",j=>!j.germanLevel],["A1–A2",j=>lvIdx(j.germanLevel)>=0&&lvIdx(j.germanLevel)<=1],["B1",j=>lvIdx(j.germanLevel)===2],["B2",j=>lvIdx(j.germanLevel)===3],["C1–C2",j=>lvIdx(j.germanLevel)>=4]];
+  const gN=grp.map(([l,f])=>[l,mR.filter(f).length]),mine=lvIdx(myGerman),within=mR.filter(j=>!j.germanLevel||lvIdx(j.germanLevel)<=mine).length,COL=["#1D4ED8","#6E8EF0","#F5B66B","#E8913A","#B54708"];
+  const above=(l,i)=>i>0&&mine<i;
+  $("hDe").innerHTML=mR.length?`<div class="hseg2" role="img" aria-label="${esc(gN.map(([l,v])=>l+" "+v).join(", "))}">${gN.map(([l,v],i)=>v?`<i class="${above(l,i)?"hatch":""}" style="flex:${v};background-color:${COL[i]}" title="${esc(l+": "+v)}"></i>`:"").join("")}</div>
+    <div class="hdl">${gN.map(([l,v],i)=>`<span><i style="background:${COL[i]}"></i>${esc(t(l))}<b>${v}</b></span>`).join("")}</div>
+    <p class="hmut"><b class="in">${within}</b> ${esc(t("within your level"))} · <b class="out">${mR.length-within}</b> ${esc(t("above"))}</p>`:`<p class="muted">${esc(t("No matches in this range yet."))}</p>`;
+  $("hDeMe").textContent=t("You: {l}",{l:myGerman});
+  // Breakdown
+  const key={Source:j=>hSrc(j.source||""),"Job type":typeOf,City:hCity}[hTab],agg={};
+  mR.forEach(j=>{(agg[key(j)]??={m:0,a:0,r:0}).m++});sR.forEach(j=>{const x=agg[key(j)]??={m:0,a:0,r:0};x.a++;if(REPLY.includes(j.status))x.r++});
+  let br=Object.entries(agg).filter(([k])=>k!=="Other").sort((a,b)=>b[1].m-a[1].m||b[1].a-a[1].a);
+  const rest=[...br.slice(5),...(agg.Other?[["Other",agg.Other]]:[])];br=br.slice(0,5); // rows always add up to the tile
+  if(rest.length){const o={m:0,a:0,r:0};rest.forEach(([,x])=>{o.m+=x.m;o.a+=x.a;o.r+=x.r});br.push(["Other",o])}
+  const bmx=Math.max(1,...br.map(([,x])=>x.m));
+  $("hTabs").innerHTML=["Source","Job type","City"].map(k=>`<button type="button" role="tab" aria-selected="${k===hTab}" data-ht="${esc(k)}">${esc(t(k))}</button>`).join("");
+  const p0=sR.length?sR.filter(j=>REPLY.includes(j.status)).length/sR.length:0,ci=br.map(([,x])=>x.a?shrunk(x.r,x.a,p0):null),pc=v=>Math.round(100*v)+"%";
+  let bi=sR.length>=10?ci.reduce((b,c,i)=>c&&br[i][1].a>=5&&(b<0||c.est>ci[b].est)?i:b,-1):-1;if(bi>=0&&ci[bi].lo<=p0)bi=-1; // only a real lead: its whole range above your average
+  $("hBrRes").hidden=bi<0;if(bi>=0)$("hBrRes").innerHTML=`${esc(t("Most replies"))} <b>${esc(t(br[bi][0]))} · ${pc(ci[bi].est)}</b>`;
+  $("hBr").innerHTML=br.length?`<div class="hbr hh"><span>${esc(t(hTab))}</span><span></span><span>${esc(t("Matches"))}</span><span>${esc(t("Applied"))}</span><span>${esc(t("Reply rate"))}</span></div>`
+    +br.map(([k,x],i)=>`<div class="hbr${i===bi?" best":""}"><span>${esc(t(k))}</span><span class="hbar"><i style="width:${100*x.m/bmx}%"></i></span><b>${x.m}</b><span>${x.a}</span>`
+      +(ci[i]?`<span class="hci" title="${esc(t("{r} replies of {a} applications. Few applications pull the rate toward your average of {p}.",{r:x.r,a:x.a,p:pc(p0)}))}"><span class="hcit" aria-hidden="true"><i class="avg" style="left:${100*p0}%"></i><i class="wh" style="left:${100*ci[i].lo}%;width:${100*(ci[i].hi-ci[i].lo)}%"></i><i class="dot" style="left:${100*ci[i].est}%"></i></span><b>${pc(ci[i].est)}</b><small>${pc(ci[i].lo)}–${pc(ci[i].hi)}</small></span>`:`<span class="hci few">—</span>`)+`</div>`).join("")
+    +(sR.length?`<p class="hlgd"><span><i></i>${esc(t("your average {p}",{p:pc(p0)}))}</span><span>${esc(t("Few applications means a wide range"))}</span></p>`:"")
+    :`<p class="muted">${esc(t("No matches in this range yet."))}</p>`;
+  // When jobs are posted: top 4 sources by weekday
+  const srcs=Object.entries(mR.reduce((o,j)=>(o[hSrc(j.source||"")]=(o[hSrc(j.source||"")]||0)+1,o),{})).sort((a,b)=>b[1]-a[1]).slice(0,4).map(x=>x[0]);
+  const DN=[...Array(7)].map((_,i)=>new Date(2026,10,30+i).toLocaleDateString(LOC,{weekday:"short"}));
+  $("hHeat").innerHTML=srcs.length?`<span></span>${DN.map(d=>`<span class="hd">${esc(d)}</span>`).join("")}`+srcs.map(sn=>{const c=[0,0,0,0,0,0,0];
+      mR.filter(j=>hSrc(j.source||"")===sn).forEach(j=>{const d=new Date(String(j.postedAt||j.foundAt||"").slice(0,10)+"T00:00:00");if(!isNaN(d))c[(d.getDay()+6)%7]++});const m=Math.max(1,...c);
+      return `<span class="hr">${esc(sn)}</span>`+c.map((v,i)=>`<span class="hcell" style="--a:${[.05,.12,.22,.34][Math.min(3,Math.floor(4*v/(m+1)))]}" title="${esc(sn+", "+DN[i]+": "+v)}">${v}</span>`).join("")}).join("")
+    :`<p class="muted" style="grid-column:1/-1">${esc(t("No matches in this range yet."))}</p>`;
+  renderModels(W,s,sR,from);
 }
-function render(){renderPipe();renderList();renderHome();renderApps();renderInsights()}
+$("hunt").addEventListener("click",e=>{if(e.target.closest("[data-hmode]")){hModeUser=e.target.closest("[data-hmode]").dataset.hmode;renderHunt();document.querySelector(`[data-hmode="${hModeUser}"]`)?.focus();return}const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.hn){hN=+b.dataset.hn;hWk=null}else if(b.id==="hCmp")hCmp=!hCmp;else if(b.dataset.hm){hM=b.dataset.hm;hWk=null}
+  else if(b.dataset.hw!=null){const i=+b.dataset.hw;hWk=hWk===i?null:i}else return;renderHunt();if(b.id||b.dataset.hn||b.dataset.hm)document.querySelector(b.id?"#"+b.id:b.dataset.hn?`[data-hn="${b.dataset.hn}"]`:`[data-hm="${b.dataset.hm}"]`)?.focus()});
+$("hunt").addEventListener("input",e=>{if(e.target.id!=="hPace")return;hPace=+e.target.value;renderHunt();$("hPace")?.focus()});
+$("hGrow").addEventListener("change",e=>{const k=e.target.dataset.hg;if(!k)return;hGrow??=new Set();e.target.checked?hGrow.add(k):hGrow.delete(k);renderHunt();document.querySelector(`[data-hg="${CSS.escape(k)}"]`)?.focus()});
+$("hunt2").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.hs){hSort=b.dataset.hs;renderHunt();document.querySelector(`[data-hs="${b.dataset.hs}"]`)?.focus();return}
+  if(b.dataset.ht){hTab=b.dataset.ht;renderHunt();document.querySelector(`[data-ht="${CSS.escape(hTab)}"]`)?.focus();return}
+  if(b.dataset.copy){try{navigator.clipboard.writeText(b.dataset.copy);b.textContent=t("Copied")}catch{}}});
+/* The error line: one plain sentence at the bottom, only for problems the user can fix. */
+function eline(msg,fix){const el=$("eline");if(!msg){el.hidden=true;return}
+  $("elineTx").textContent=msg;el.dataset.fix=fix||"";$("elineFix").textContent=t(fix==="settings"?"Open Settings":"Try again");el.hidden=false}
+$("elineFix").onclick=()=>{const f=$("eline").dataset.fix;$("eline").hidden=true;if(f==="settings")location.hash="#settings";else refresh()};
+$("elineX").onclick=()=>{$("eline").hidden=true;elineGone=$("elineTx").textContent};
+let elineGone="";
+function render(){renderPipe();renderList();renderHome();renderApps();renderHunt()}
 
 /* ---------- Board drag and drop ---------- */
 $("board").addEventListener("dragstart",e=>{const c=e.target.closest(".acard");if(!c)return;e.dataTransfer.setData("text/plain",c.dataset.drag);e.dataTransfer.effectAllowed="move";c.classList.add("dragging")});
@@ -2306,6 +2582,7 @@ function renderOffice(){
   if(!$("chr"))buildOffice();
   const s=lvOn&&lvStage?{st:lvStage,note:""}:officeState(),idx=OFF.findIndex(o=>o[0]===s.st),[,name,x,y]=OFF[idx],working=s.st!=="break";
   OFF.forEach(([k],i)=>{$("stn-"+k).classList.toggle("on",i===idx&&working);const t=$("tag-"+k);t.classList.toggle("on",i===idx);t.classList.toggle("rest",i===idx&&!working);t.classList.toggle("done",working&&!localGmail&&i<idx&&k!=="break")});
+  $("offSec").hidden=!working&&!s.warn&&!lvOn; // the office is the live view of a search; between searches the page is about your job hunt
   const pill=$("off-state");pill.className="offpill"+(s.warn?" warn":working?" work":"");
   pill.textContent=s.warn?t("Search interrupted"):working?t("Working: {x}",{x:t(name)}):t("On a break");
   offProgress();
@@ -2938,14 +3215,14 @@ async function refresh(){
     const sig=JSON.stringify(st);
     if(sig===lastState)return;
     lastState=sig;
-    jobs=st.jobs;blueCard=st.blueCard||null;visaHints=!!st.visaHints;runs=st.runs;runLog=st.history||[];weekly=st.weekly;unlocksData=st.unlocks;diagData=st.diagnosis;
+    jobs=st.jobs;blueCard=st.blueCard||null;visaHints=!!st.visaHints;runs=st.runs;runLog=st.history||[];weekly=st.weekly;unlocksData=st.unlocks;diagData=st.diagnosis;matchLine=st.matchLine??70;myGerman=st.myGerman||"A2";{const re=st.run&&st.run.error||"";eline(re&&re!==elineGone?re:"",/Settings/.test(re)?"settings":"retry")}
     searchCfg=st.search||{};fillFilters();
     $("gmailBtn").hidden=!st.gmailEnabled;$("gmHint").hidden=!!st.gmailEnabled;aiOn=!!st.aiEnabled;gmailOn=!!st.gmailEnabled;
     firstName=st.firstName||"";if(st.schedule)sched=st.schedule;renderSched();
     if(!st.profileReady&&!cvPrompted){cvPrompted=true;openSetup()}
     render();renderRuns();showRun(st.run);renderOffice();
     const o=officeState();lvWatch(!!(st.run&&st.run.running)||o.st!=="break"&&!o.warn&&!localGmail);
-  }catch(e){if(!jobs.length){$("strip").innerHTML=`<span class="ok bad">Cannot reach Stellenpilot. Start it again with: stellenpilot serve</span>`}}
+  }catch(e){eline(t("Cannot reach Stellenpilot. It may have closed; start it again."),"retry");if(!jobs.length){$("strip").innerHTML=`<span class="ok bad">Cannot reach Stellenpilot. Start it again with: stellenpilot serve</span>`}}
 }
 route();refresh();setInterval(refresh,5000);
 (()=>{let k=null;try{k=sessionStorage.getItem("sp-setup");sessionStorage.removeItem("sp-setup")}catch{}

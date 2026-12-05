@@ -26,7 +26,7 @@ CAMEL = {"id": "_id", "status_source": "statusSource", "status_updated_at": "sta
          "status_note": "statusNote", "gap_tags": "gapTags", "cv_style": "cvStyle", "interview_at": "interviewAt", "prep_done": "prepDone",
          "found_at": "foundAt", "posted_at": "postedAt", "job_type": "jobType", "closed_at": "closedAt",
          "german_level": "germanLevel", "summary_en": "summaryEn", "docs_made": "docsMade", "gmail_updates": "gmailUpdates", "stage_at": "stageAt", "stage_note": "stageNote",
-         "finished_at": "finishedAt", "rating_reason": "ratingReason"}
+         "finished_at": "finishedAt", "rating_reason": "ratingReason", "applied_at": "appliedAt"}
 SENT = {"applied", "interview", "offer", "rejected"}
 LOCAL_NAMES = {"127.0.0.1", "localhost", "[::1]"}
 SLOW_POSTS = {"/api/add", "/api/gmail", "/api/gmail/imap", "/api/cv/import", "/api/cv/reread", "/api/gmail/connect", "/api/builtin/test"}
@@ -425,6 +425,7 @@ def make_handler(settings, port: int = 8765):
             if self.path in fonts:
                 return self._send(200, fonts[self.path], "font/woff2")
             if self.path == "/api/state":
+                from .pipeline import my_german_level
                 jobs = db.jobs()
                 fill_skills(jobs, settings.profile)
                 fill_lifts(jobs, settings.profile)
@@ -436,6 +437,8 @@ def make_handler(settings, port: int = 8765):
                     "weekly": weekly_summary(jobs),
                     "unlocks": unlocks(jobs, settings.profile, settings["tailor"]["min_match"]),
                     "diagnosis": diagnosis(jobs),
+                    "matchLine": settings["tailor"]["min_match"],
+                    "myGerman": my_german_level(settings),
                     "blueCard": blue_card_info(),
                     "visaHints": bool(settings["ui"].get("visa_hints")),
                     "gmailEnabled": bool(settings["gmail"].get("enabled")),
