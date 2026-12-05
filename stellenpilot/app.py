@@ -7,6 +7,8 @@ acts as the normal command line, which the daily task uses: `Stellenpilot.exe --
 """
 from __future__ import annotations
 
+from .http import friendly_error
+
 import os
 import sys
 import threading
@@ -70,7 +72,7 @@ def main(argv: list[str] | None = None) -> int:
         try:
             serve(settings, PORT)
         except BaseException as e:  # noqa: BLE001 (shown in the window instead of a crash)
-            failed.append(str(e) or e.__class__.__name__)
+            failed.append(friendly_error(e))
     threading.Thread(target=run, daemon=True).start()
     return _window(url, home, failed)
 

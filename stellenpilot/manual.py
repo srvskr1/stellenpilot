@@ -15,7 +15,7 @@ import ssl
 import urllib.parse
 import urllib.request
 
-from .http import USER_AGENT
+from .http import USER_AGENT, friendly_error
 from .text import dedupe_key, strip_html
 from .llm import job_ad
 
@@ -132,7 +132,7 @@ def fetch_page(url: str) -> str:
 
 
 def job_from_feed(url: str, country: str = "") -> dict:
-    """Job links on Greenhouse, Lever, Ashby, Personio or SmartRecruiters: read the job from the
+    """Job links on Greenhouse, Lever, Ashby, Personio, SmartRecruiters or Workable: read the job from the
     company's public feed, which is cleaner than the web page and meant for third parties."""
     from .sources.watchlist import fetch_company, parse_careers_url
     entry = parse_careers_url(url)
@@ -236,7 +236,7 @@ def build_job(*, url: str = "", text: str = "", title: str = "", company: str = 
             except AddError:
                 raise
             except Exception as e:
-                raise AddError(f"Could not open the page ({e}). Copy the ad text and add it with --text "
+                raise AddError(f"Could not open the page ({friendly_error(e)}). Copy the ad text and add it with --text "
                                "(or paste it into the dashboard).") from None
             info = job_from_jsonld(page)
             if not info.get("description"):

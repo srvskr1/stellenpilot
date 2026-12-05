@@ -28,6 +28,9 @@ class WatchlistTests(unittest.TestCase):
             "https://jobs.ashbyhq.com/deepl/123": "ashby:deepl",
             "https://hornetsecurity.jobs.personio.de/job/1": "personio:hornetsecurity",
             "https://jobs.smartrecruiters.com/BoschGroup/7443": "smartrecruiters:BoschGroup",
+            "https://apply.workable.com/acme/j/DFE5C996FC/": "workable:acme",
+            "https://acme.workable.com/": "workable:acme",
+            "https://apply.workable.com/j/DFE5C996FC": None,
             "https://www.linkedin.com/jobs/view/1": None,
         }
         for url, entry in cases.items():
@@ -60,6 +63,16 @@ class WatchlistTests(unittest.TestCase):
             j = wl.personio("acme")[0]
         self.assertEqual((j["title"], j["company"], j["location"]), ("Werkstudent Data", "Acme GmbH", "Essen"))
         self.assertIn("SQL reports", j["description"])
+
+    def test_workable_widget(self):
+        data = {"name": "Acme", "jobs": [{"title": "Data Engineer", "shortcode": "AB12CD", "telecommuting": True,
+                                          "url": "https://apply.workable.com/j/AB12CD", "published_on": "2026-11-05",
+                                          "city": "Berlin", "country": "Germany", "description": "<p>dbt and SQL</p>"}]}
+        with mock.patch.object(wl, "request_json", return_value=data):
+            j = wl.workable("acme")[0]
+        self.assertEqual((j["id"], j["company"], j["location"], j["remote"], j["posted_at"]),
+                         ("wl-wk-acme-AB12CD", "Acme", "Berlin, Germany", True, "2026-11-05"))
+        self.assertEqual(j["description"], "dbt and SQL")
 
     def test_title_rules_need_all_words(self):
         rules = [["data", "engineer"], ["data"]]

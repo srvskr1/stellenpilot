@@ -12,7 +12,7 @@ from email.message import EmailMessage
 
 from datetime import datetime
 
-from .http import HttpError, request_json
+from .http import HttpError, request_json, friendly_error
 
 TELEGRAM_LIMIT = 4096
 
@@ -80,7 +80,7 @@ def send_telegram(settings, body: str) -> None:
     except HttpError as e:
         hint = {401: "the bot token is wrong; copy it again from @BotFather",
                 400: "the chat id is wrong, or you have not messaged your bot yet; run stellenpilot telegram-id",
-                403: "the bot cannot write to you; open your bot in Telegram and press Start"}.get(e.status, str(e))
+                403: "the bot cannot write to you; open your bot in Telegram and press Start"}.get(e.status, friendly_error(e))
         raise RuntimeError(f"telegram: {hint}") from None
     if not data.get("ok"):
         raise RuntimeError(f"telegram: {data.get('description', 'unknown error')}")
@@ -112,5 +112,5 @@ def send_digest(settings, db, result: dict, today: str) -> list[str]:
             try:
                 fn()
             except Exception as e:
-                problems.append(f"{channel} digest: {e}")
+                problems.append(f"{channel} digest: {friendly_error(e)}")
     return problems

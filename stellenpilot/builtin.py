@@ -306,7 +306,8 @@ def _plain(e: Exception | None) -> str:
         return "Not enough free disk space. The AI needs about 3 GB."
     if isinstance(e, OSError) and "checksum" not in text:  # timeouts, refused, DNS, cut off (WinError 10060 too)
         return NETWORK
-    return text
+    from .http import friendly_error
+    return friendly_error(e)
 
 
 # ------------------------------------------------------------------ engine process

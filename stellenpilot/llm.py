@@ -42,7 +42,7 @@ class LLM:
         c = settings["llm"]
         self.provider = (c.get("provider") or "none").lower()
         if self.provider not in CLOUD | set(LOCAL_PRESETS) | {"none"}:
-            raise RuntimeError(f"Unknown llm.provider '{self.provider}'. Use one of: none, anthropic, openai, {', '.join(LOCAL_PRESETS)}")
+            raise RuntimeError(f"The AI choice '{self.provider}' is not known. In Settings, pick one of: none, anthropic, openai, {', '.join(LOCAL_PRESETS)}")
         self.model = c.get("model") or {"anthropic": "claude-haiku-4-5-20251001", "builtin": "standard"}.get(self.provider, "")
         self.local = self.provider in LOCAL_PRESETS
         # JOBHUNT_LLM_BASE_URL overrides the config, handy in Docker (host.docker.internal).
@@ -57,17 +57,17 @@ class LLM:
         self.max_chars = int(c.get("max_input_chars") or (4000 if self.local else 6000))
         self.settings = settings
         if self.provider == "anthropic" and not settings.secret("ANTHROPIC_API_KEY"):
-            raise RuntimeError("llm.provider is anthropic but ANTHROPIC_API_KEY is not set")
+            raise RuntimeError("Anthropic is chosen as the AI, but no Anthropic API key is saved. Paste it in Settings, under AI.")
         if self.provider == "openai" and not settings.secret("OPENAI_API_KEY") and not self.base_url:
-            raise RuntimeError("llm.provider is openai but OPENAI_API_KEY is not set")
+            raise RuntimeError("OpenAI is chosen as the AI, but no OpenAI API key is saved. Paste it in Settings, under AI.")
         if self.provider == "builtin":
             from . import builtin
             self.model = self.model if self.model in builtin.MODELS else "standard"
             self.base_url = ""  # set when the engine starts
         if self.provider == "local" and not self.base_url:
-            raise RuntimeError("llm.provider is local: set llm.base_url, e.g. http://localhost:8080/v1")
+            raise RuntimeError("A local AI server is chosen, but its address is empty. Enter it in Settings, under AI (for example http://localhost:8080/v1).")
         if self.enabled and not self.model:
-            raise RuntimeError("Set llm.model in config.toml (for Ollama e.g. qwen3.5:4b)")
+            raise RuntimeError("No AI model name is set. Enter it in Settings, under AI (for Ollama for example qwen3.5:4b).")
 
     @property
     def enabled(self) -> bool:
@@ -111,7 +111,7 @@ class LLM:
                     raise
             return strip_thinking((data.get("message") or {}).get("content", ""))
         if self.provider == "none":
-            raise RuntimeError("No LLM configured (llm.provider = none)")
+            raise RuntimeError("No AI is turned on. Turn one on in Settings, under AI.")
         return self._openai_compatible(system, user, max_tokens, want_json)
 
     def _openai_compatible(self, system: str, user: str, max_tokens: int, want_json: bool) -> str:
@@ -229,7 +229,7 @@ def parse_json(text: str) -> dict:
     text = re.sub(r"```(?:json)?", "", text or "")
     start = text.find("{")
     if start < 0:
-        raise ValueError(f"LLM did not return JSON: {text[:200]}")
+        raise ValueError("The AI answered in the wrong format. Try again; if it keeps happening, pick a bigger model in Settings.")
     depth, in_str, esc = 0, False, False
     for i, ch in enumerate(text[start:], start):
         if in_str:
@@ -248,4 +248,4 @@ def parse_json(text: str) -> dict:
             depth -= 1
             if depth == 0:
                 return json.loads(text[start:i + 1])
-    raise ValueError(f"LLM returned incomplete JSON: {text[:200]}")
+    raise ValueError("The AI's answer was cut off before it was finished. Try again; if it keeps happening, pick a bigger model in Settings.")
