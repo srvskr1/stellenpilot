@@ -11,7 +11,9 @@ Job analytics and AI job matching in one platform. Its agents find the jobs that
 [![Website](https://img.shields.io/badge/website-stellenpilot.dev-2563eb)](https://stellenpilot.dev)
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-Stellenpilot-DA552F?logo=producthunt&logoColor=white)](https://www.producthunt.com/products/stellenpilot)
 
-![Stellenpilot in 40 seconds: Home, scored jobs with honest gaps, a tailored CV and cover letter, a mock interview and the applications board](https://raw.githubusercontent.com/srvskr1/stellenpilot/main/docs/demo.gif)
+[![Watch the 2 minute tour: the daily search, reviewing new jobs, why a job fits, a tailored CV and cover letter, interview prep, the applications board and your job hunt analytics](https://raw.githubusercontent.com/srvskr1/stellenpilot/main/docs/tour-poster.jpg)](https://stellenpilot.dev/tour.mp4)
+
+**[Watch the 2 minute tour](https://stellenpilot.dev/tour.mp4)**: every part of Stellenpilot, from the daily search to your job hunt analytics.
 
 <sub>All names, companies and jobs in this demo are fictional.</sub>
 
