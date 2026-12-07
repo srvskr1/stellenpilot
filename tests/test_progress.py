@@ -194,6 +194,29 @@ class LiveEventsTest(unittest.TestCase):
         self.assertEqual((out[0]["backed"], out[0]["bad"]), (["Python"], []))
         self.assertEqual(out[1]["bad"], ["Kafka"])
 
+    def test_template_letter_reaches_the_live_view_without_ai(self):
+        """Without AI the office paper used to stay blank: the template is now sent as a draft."""
+        from stellenpilot import progress
+        from stellenpilot.tailor import letter_body
+        job = {"title": "Data Engineer", "company": "Acme", "description": "Python and SQL pipelines."}
+        profile = {"person": {"name": "Alex"}, "skills": {"Languages": ["Python", "SQL"]}, "summary": "I build data pipelines."}
+        plan = {"covered": ["Python", "SQL"], "learning": [], "missing": [], "coverage": 100, "summary": "I build data pipelines."}
+        got = []
+        with progress.events_to(lambda kind, **d: got.append((kind, d))):
+            body, _ = letter_body(job, profile, plan, None, "en")
+        drafts = [d for k, d in got if k == "draft"]
+        self.assertEqual(len(drafts), 1)
+        self.assertTrue(drafts[0]["template"])
+        self.assertEqual(drafts[0]["bad"], [])
+        self.assertEqual(" ".join(s["text"] for s in drafts[0]["sentences"]).split(), body.split())
+
+    def test_office_paper_stays_open_between_documents(self):
+        """The paper closing after every document made the room rescale five times in a row."""
+        html = (Path(__file__).resolve().parents[1] / "stellenpilot" / "web" / "index.html").read_text(encoding="utf-8")
+        docs = html[html.index("async docs(e){"):]
+        self.assertNotIn("lvPaper(false)", docs[:docs.index("},")])
+        self.assertIn("async mail(e){lvPaper(false)", html)
+
     def test_nothing_is_written_outside_a_search(self):
         from stellenpilot import progress
         progress.emit("job", title="x")  # no sink: must not raise

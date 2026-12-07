@@ -454,6 +454,9 @@ def letter_body(job: dict, profile: dict, plan: dict, llm=None, lang: str = "en"
     """Returns (body, note). Falls back to a plain template when the guard rejects the draft."""
     template = template_letter_de(job, plan) if lang == "de" else template_letter(job, plan)
     if not (llm and llm.enabled):
+        from . import progress
+        # The live view types the template too, so the paper is never blank without AI.
+        progress.emit("draft", n=1, sentences=sentence_checks(template, profile, job), bad=[], template=True)
         return template, "Template letter (no LLM configured)."
     name = (profile.get("person") or {}).get("name", "")
     user = f"CANDIDATE PROFILE\n{profile_text(profile)}\n\nJOB\n{job['title']} at {job['company']}\n{job_ad(job['description'], llm.max_chars)}\n\nCandidate name: {name}"
