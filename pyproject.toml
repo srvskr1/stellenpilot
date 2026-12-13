@@ -32,6 +32,7 @@ Documentation = "https://github.com/srvskr1/stellenpilot/blob/main/INSTALL.md"
 
 [project.optional-dependencies]
 gmail = ["google-api-python-client>=2.100", "google-auth-oauthlib>=1.2"]
+hosted = ["psycopg[binary]>=3.2"]
 
 [project.scripts]
 stellenpilot = "stellenpilot.cli:main"
