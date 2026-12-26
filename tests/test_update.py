@@ -74,11 +74,11 @@ class StatusTests(unittest.TestCase):
             s = self.status(fetch=release())
         self.assertIn("pip install -U stellenpilot", s["command"])
 
-    def test_homebrew_install_gets_brew_upgrade(self):
+    def test_homebrew_install_gets_no_command(self):
         with mock.patch("stellenpilot.launch.frozen", return_value=False), \
              mock.patch.object(update, "homebrew", return_value=True):
             s = self.status(plat="mac", fetch=release())
-        self.assertEqual(s["command"], "brew upgrade stellenpilot")
+        self.assertNotIn("command", s)  # the tap is no longer updated
 
     def test_homebrew_is_told_apart_by_its_cellar_path(self):
         self.assertTrue(update.homebrew("/opt/homebrew/Cellar/stellenpilot/0.12.0/libexec"))

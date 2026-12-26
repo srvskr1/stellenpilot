@@ -101,10 +101,9 @@ def status(home: Path, enabled: bool = True, current: str = __version__, fetch=N
     page = info.get("page") or PAGE_PREFIX + "latest"
     out.update(available=True, latest=info["version"], page=page,
                download=(info.get("downloads") or {}).get(platform()) or page)
-    if not frozen():  # a pip, Homebrew or Docker install updates with a command, the app download is the alternative
+    if not frozen() and not homebrew():  # pip and Docker update with a command; Homebrew gets no new versions any more
         from .schedule import in_docker
         exe = sys.executable
         out["command"] = ("docker compose pull && docker compose up -d" if in_docker()
-                          else "brew upgrade stellenpilot" if homebrew()
                           else f'"{exe}" -m pip install -U stellenpilot' if " " in exe else f"{exe} -m pip install -U stellenpilot")
     return out
