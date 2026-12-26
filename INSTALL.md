@@ -6,9 +6,10 @@ This guide takes you from nothing to your first real job search in about 15 minu
 |---|---|---|
 | [W. Windows app](#w-windows-app-easiest) | **Windows, the easiest way** | nothing, Python is included |
 | [Mac app](docs/mac.md) | **Macs with an Apple chip, the easiest way** | nothing, Python is included |
-| Homebrew | macOS and Linux, if you already use Homebrew | Homebrew. Run `brew tap srvskr1/stellenpilot`, `brew trust --formula srvskr1/stellenpilot/stellenpilot` and `brew install stellenpilot`, then continue with [First day setup](#first-day-setup). Update with `brew upgrade stellenpilot`. |
 | [A. Python](#a-install-with-python) | macOS and Linux, or if you like the terminal | Python 3.11 or newer |
 | [B. Docker](#b-install-with-docker) | if you already use Docker, or Python gives you trouble | Docker Desktop (Windows, Mac) or Docker Engine (Linux) |
+
+Installed with Homebrew before? It no longer gets new versions. [Uninstall it](docs/uninstall.md) (your workspace folder stays) and pick one of the ways above.
 
 After installing, continue with [First day setup](#first-day-setup). It is the same for every way.
 

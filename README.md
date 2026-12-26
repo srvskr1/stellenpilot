@@ -26,16 +26,7 @@ Job analytics and AI job matching in one platform. Its agents find the jobs that
 
 No Python needed. First time on a Mac? [Read this first](https://github.com/srvskr1/stellenpilot/blob/main/docs/mac.md)
 
-**Mac or Linux with Homebrew:**
-
-```bash
-brew tap srvskr1/stellenpilot
-brew trust --formula srvskr1/stellenpilot/stellenpilot
-brew install stellenpilot
-stellenpilot serve
-```
-
-**Linux or Python 3.11+:**
+**Linux, Intel Mac or Python 3.11+:**
 
 ```bash
 pip install stellenpilot
